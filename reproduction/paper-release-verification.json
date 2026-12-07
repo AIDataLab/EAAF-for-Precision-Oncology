@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-07",
+  "unit_tests": 20,
+  "workflow_invocations": [
+    {
+      "run": "native-SYNTHETIC",
+      "status": "PASS",
+      "stages": [
+        "native-smoke"
+      ]
+    },
+    {
+      "run": "audit-SYNTHETIC",
+      "status": "PASS",
+      "stages": [
+        "smoke-core"
+      ]
+    },
+    {
+      "run": "benchmark-SYNTHETIC",
+      "status": "PASS",
+      "stages": [
+        "smoke-core",
+        "smoke-benchmark"
+      ]
+    },
+    {
+      "run": "fei-ALL",
+      "status": "PASS",
+      "stages": [
+        "220-smoke-BRCA",
+        "220-smoke-GBM",
+        "220-smoke-LGG",
+        "220-smoke-OV",
+        "111F-plan"
+      ]
+    },
+    {
+      "run": "fei-summary-ALL",
+      "status": "PASS",
+      "stages": [
+        "280B"
+      ]
+    },
+    {
+      "run": "dream4-DREAM4",
+      "status": "PASS",
+      "stages": [
+        "113-preflight",
+        "113"
+      ]
+    },
+    {
+      "run": "dream4-holdout-DREAM4",
+      "status": "PASS",
+      "stages": [
+        "112I"
+      ]
+    },
+    {
+      "run": "ablation-DREAM4",
+      "status": "PASS",
+      "stages": [
+        "114",
+        "115",
+        "116"
+      ]
+    },
+    {
+      "run": "baselines-ALL",
+      "status": "PASS",
+      "stages": [
+        "400-DREAM4",
+        "400-BRCA",
+        "400-GBM",
+        "400-LGG",
+        "400-OV"
+      ]
+    },
+    {
+      "run": "rank-baselines-DREAM4",
+      "status": "PASS",
+      "stages": [
+        "420",
+        "430",
+        "440",
+        "450",
+        "460"
+      ]
+    },
+    {
+      "run": "arbitration-DREAM4",
+      "status": "PASS",
+      "stages": [
+        "410",
+        "410B"
+      ]
+    },
+    {
+      "run": "mechanism-ALL",
+      "status": "PASS",
+      "stages": [
+        "390"
+      ]
+    },
+    {
+      "run": "paper-policy-BRCA",
+      "status": "PASS",
+      "stages": [
+        "brca-paper-policy"
+      ]
+    },
+    {
+      "run": "clinical-GBM",
+      "status": "PASS",
+      "stages": [
+        "127B-GBM"
+      ]
+    },
+    {
+      "run": "clinical-LGG",
+      "status": "PASS",
+      "stages": [
+        "127B-LGG"
+      ]
+    },
+    {
+      "run": "clinical-OV",
+      "status": "PASS",
+      "stages": [
+        "127B-OV"
+      ]
+    }
+  ],
+  "clinical_audit_from_frozen_registry": {
+    "GBM": {
+      "start": "frozen native registry",
+      "stages": [
+        "graph context",
+        "external validation",
+        "final integration"
+      ],
+      "rows": 5125
+    },
+    "LGG": {
+      "start": "frozen native registry",
+      "stages": [
+        "graph context",
+        "external validation",
+        "final integration"
+      ],
+      "rows": 2783
+    },
+    "OV": {
+      "start": "frozen native registry",
+      "stages": [
+        "graph context",
+        "external validation",
+        "final integration"
+      ],
+      "rows": 2765
+    }
+  },
+  "brca_paper_policy": {
+    "classified_rows": 6137,
+    "key_and_policy_columns_exact_match": true,
+    "compared_columns": [
+      "subtype",
+      "skeleton_gene_a",
+      "skeleton_gene_b",
+      "integration_tier_v2",
+      "integration_tier_rank_v2",
+      "integration_status_v2",
+      "mechanism_use_recommendation_v2",
+      "computational_corroboration_v2",
+      "native_positive_component_v2",
+      "high_topology_component_v2",
+      "multi_method_proposal_component_v2",
+      "supporting_method_count_v2",
+      "qualified_external_component_v2",
+      "qualified_multi_source_component_v2",
+      "critical_conflict_codes_v2",
+      "evidence_gap_codes_v2",
+      "truth_accessed_by_policy_v2"
+    ],
+    "full_arrow_table_equal": true,
+    "parquet_bytes_equal": true,
+    "integration_tier_v2_counts": {
+      "A_MULTILAYER_STRONG": 374,
+      "B_MULTILAYER_SUPPORTED": 1576,
+      "C_EXTERNAL_SUPPORTED_SECONDARY": 442,
+      "D_COMPUTATIONAL_DISCOVERY_ONLY": 2876,
+      "E_BROAD_EXTERNAL_REVIEW": 721,
+      "F_INSUFFICIENT_EVIDENCE": 148
+    },
+    "reproduced_sha256": "5b4ebd201319729f7f2d53899128963f546f81a877e840e319d2bb3d7b2d35d8",
+    "archive_sha256": "5b4ebd201319729f7f2d53899128963f546f81a877e840e319d2bb3d7b2d35d8"
+  },
+  "included_data_files": 940,
+  "verified_raw_dream4_inputs": 10,
+  "scope": {
+    "verification_environment": "isolated Linux reference environment",
+    "production_jobs_outside_this_check": [
+      "full native model retraining",
+      "formal FEI grid",
+      "independent cohort replication from raw files"
+    ]
+  }
+}

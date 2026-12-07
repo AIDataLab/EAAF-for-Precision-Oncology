@@ -1,0 +1,114 @@
+{
+  "verification_phase": "isolated GitHub release",
+  "verified_entry_points": [
+    "step113_preflight",
+    "step112i_holdout",
+    "step105_registry",
+    "step280b_summary"
+  ],
+  "checks": [
+    {
+      "name": "unit",
+      "exit": 0
+    },
+    {
+      "name": "step113_aggregate",
+      "exit": 0
+    },
+    {
+      "name": "step111f_plan",
+      "exit": 0
+    },
+    {
+      "name": "step127b_GBM",
+      "exit": 0
+    },
+    {
+      "name": "step127b_LGG",
+      "exit": 0
+    },
+    {
+      "name": "step127b_OV",
+      "exit": 0
+    },
+    {
+      "name": "assets_multicancer-context",
+      "exit": 0
+    },
+    {
+      "name": "assets_brca-fei-plan",
+      "exit": 0
+    },
+    {
+      "name": "assets_dream4-multiseed-preflight",
+      "exit": 0
+    },
+    {
+      "name": "assets_dream4-holdout",
+      "exit": 0
+    },
+    {
+      "name": "assets_brca-ten-model-registry",
+      "exit": 0
+    },
+    {
+      "name": "assets_four-cancer-fei-summary",
+      "exit": 0
+    },
+    {
+      "name": "assets_dream4-multiseed-aggregate",
+      "exit": 0
+    }
+  ],
+  "blocked_original_project_access": [],
+  "scientific_output_comparisons": {
+    "DREAM4 holdout": {
+      "status": "matched",
+      "rows": 4,
+      "byte_equal": true
+    },
+    "DREAM4 five-seed mean and SD": {
+      "status": "matched",
+      "rows": 6,
+      "byte_equal": true
+    },
+    "Four-cancer FEI paper table": {
+      "status": "matched",
+      "rows": 12,
+      "byte_equal": true
+    },
+    "BRCA ten-model registry scientific columns": {
+      "status": "matched",
+      "rows": 12806,
+      "columns": [
+        "dataset",
+        "subtype",
+        "method",
+        "edge_key",
+        "directed",
+        "candidate_rank",
+        "base_edge_score",
+        "native_score",
+        "native_status"
+      ]
+    }
+  },
+  "environment": {
+    "python": "3.11.6",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "pyarrow": "25.0.0",
+    "scipy": "1.17.1",
+    "dagma": "1.1.1",
+    "tabulate": "0.10.0"
+  },
+  "profiles": {
+    "multicancer-context": 38,
+    "brca-fei-plan": 600,
+    "dream4-multiseed-preflight": 129,
+    "dream4-holdout": 4,
+    "brca-ten-model-registry": 3,
+    "four-cancer-fei-summary": 17,
+    "dream4-multiseed-aggregate": 149
+  }
+}

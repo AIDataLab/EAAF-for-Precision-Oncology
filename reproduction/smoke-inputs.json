@@ -1,0 +1,419 @@
+{
+  "profiles": {
+    "smoke-ablation": {
+      "files": [
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/00_data/assets/global/gene_names.npy",
+          "bytes": 1274,
+          "sha256": "b853e37d6f6dec75129a9284006d6615bfee2665b91fec6eb83ca0cb3152c0d9"
+        },
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/00_protocol/policy_v2_frozen/54_run_sgt_evidence_policy_v2.py",
+          "bytes": 11821,
+          "sha256": "8183c48749979a08c3f354ca9c35cc5563c4dc41e73773a0338c1352c1a6ae49"
+        },
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/03_synthetic_external_knowledge/synthetic_pair_external_evidence.parquet",
+          "bytes": 60199,
+          "sha256": "0eba6f5d424438d7a611394242593ca51447f6eaf55eb7444b35964894980336"
+        },
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/90_ground_truth_private/truth_pair_universe.parquet",
+          "bytes": 20835,
+          "sha256": "dafc0a19889c011c1cc5a0f8bd02bf470368426ec62a3d18dbd23a21efe9db02"
+        },
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/multiseed_expanded9_full9_v2_1/seed_20260729/02_native_registry/unified_native_edges_expanded9_v1_0.parquet",
+          "bytes": 7145815,
+          "sha256": "2ef97f9e3001244ea57a10a116a7ee5450cd28480d0e552629b36993799232f9"
+        },
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/multiseed_expanded9_full9_v2_1/seed_20260729/03_graph_context/context_audited_edges.parquet",
+          "bytes": 1097887,
+          "sha256": "8819cfb93b62fa22bf35c8a1f260519def398492cd645a8a09737d5e5cb5321a"
+        },
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/multiseed_expanded9_full9_v2_1/seed_20260729/04_synthetic_external_validation/synthetic_external_evidence_all_conditions.parquet",
+          "bytes": 1132742,
+          "sha256": "48667dafe4348a3bc41524139756c979ff0c640e0c699ff7a7fe2ba328360c53"
+        },
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/multiseed_expanded9_full9_v2_1/seed_20260729/04_synthetic_external_validation/validation.json",
+          "bytes": 375,
+          "sha256": "d6d7a259b5758cad4fab85d6450eabb55496ba69b9216de9e5b52cb92e464095"
+        },
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/multiseed_expanded9_full9_v2_1/seed_20260729/05_final_integration_v2_frozen/final_audited_edges_v2_all_conditions.parquet",
+          "bytes": 1127619,
+          "sha256": "ee0e92f8de1ce1355e13fdd8de5af8e9fc7b22e1472047d0563a06a145cd7d1a"
+        },
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/multiseed_expanded9_full9_v2_1/seed_20260729/05_final_integration_v2_frozen/validation.json",
+          "bytes": 530,
+          "sha256": "fa8684ea28e79202908852e31b217b1019917d8cb56544cd38e3fa9bb11a5e0d"
+        },
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/multiseed_expanded9_full9_v2_1/seed_20260729/full9_seed_manifest.json",
+          "bytes": 975,
+          "sha256": "4a1ec38182d351562e6aee90dc26c640aaadc078c8f7409cf9c703156d3a2e4b"
+        }
+      ],
+      "description": "DREAM4 frozen policy, truth, and audit artifacts for outer seed 20260729."
+    },
+    "smoke-baselines-dream4": {
+      "files": [
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/multiseed_expanded9_full9_v2_1/seed_20260729/01_base6_native/genie3/audited_edges.parquet",
+          "bytes": 293338,
+          "sha256": "2cd4bce19c96c7a266b25064a0ec2dc63f430916359fa91273184a1f7071de70"
+        },
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/multiseed_expanded9_full9_v2_1/seed_20260729/01_base6_native/gesubnet/audited_edges.parquet",
+          "bytes": 141194,
+          "sha256": "0ee263d928fa05db7981066fe3d08ce5a6250be52e5583cd408f75637187c898"
+        },
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/multiseed_expanded9_full9_v2_1/seed_20260729/01_base6_native/grnboost2/audited_edges.parquet",
+          "bytes": 306912,
+          "sha256": "aeab36765310fafef3bec95a9ab7064d927785530b5a09db9e9fe8d305caafc1"
+        },
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/multiseed_expanded9_full9_v2_1/seed_20260729/01_base6_native/pearson/audited_edges.parquet",
+          "bytes": 865874,
+          "sha256": "20a013df6f4a91316a229bc90d070463e06e6d8d85e89333a492b966593cf868"
+        },
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/multiseed_expanded9_full9_v2_1/seed_20260729/01_base6_native/spearman/audited_edges.parquet",
+          "bytes": 843959,
+          "sha256": "c92c8f7ef203d0573f4f216460a52e57e5b2125a5f9b814f99279ebe856cbadb"
+        },
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/multiseed_expanded9_full9_v2_1/seed_20260729/01_base6_native/wgcna/audited_edges.parquet",
+          "bytes": 916493,
+          "sha256": "559da55664565a6df8784431f2176fa0fc89f0214f7b754d0ea08387ec20aa32"
+        },
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/multiseed_expanded9_full9_v2_1/seed_20260729/01_new3_native/dagma/audited_edges.parquet",
+          "bytes": 90894,
+          "sha256": "2f3d914eea2490f5777119a37c43df9d920af8c65d5348e617b19ce42cd22cb0"
+        },
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/multiseed_expanded9_full9_v2_1/seed_20260729/01_new3_native/grnformer/audited_edges.parquet",
+          "bytes": 201330,
+          "sha256": "cde552cbfc2032e77c6e76203a84c77d2e9985c440f1368e4b9fe6ca67e7cef3"
+        },
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/multiseed_expanded9_full9_v2_1/seed_20260729/01_new3_native/regdiffusion/audited_edges.parquet",
+          "bytes": 73197,
+          "sha256": "ecb545ca8d12c352eec0c127183a375e4b5653c7ffb7d1735f798db209b6dcfa"
+        },
+        {
+          "path": "runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/multiseed_expanded9_full9_v2_1/seed_20260729/91_ground_truth_evaluation/policy_v2_holdout/holdout_truth_alignment.parquet",
+          "bytes": 917487,
+          "sha256": "4c5b982399e2e376ee419fc7f81f4c4b43a397e38687bed1f525935cafd682c1"
+        }
+      ],
+      "description": "DREAM4 native score tables and truth alignment for outer seed 20260729."
+    },
+    "smoke-mechanism": {
+      "files": [
+        {
+          "path": "runs/BRCA_results_expanded_v1/40_brca_subtype_mechanism_atlas_v1_0/mechanism_atlas_candidate_summary.csv",
+          "bytes": 2253,
+          "sha256": "78ecd7574aad33b447ae90e944dbeef8ee31d0c4159887cb2f11ace3ccbb20d8"
+        },
+        {
+          "path": "runs/BRCA_results_expanded_v1/48_metabric_independent_replication_v1_1/metabric_candidate_replication.csv",
+          "bytes": 3688,
+          "sha256": "a9eca95bd834b04da168299ca430586645287e526c2b9ac47dcc66826f07f5e9"
+        },
+        {
+          "path": "runs/fourcancer_mechanism/355_reactome_hallmark_corroboration_v1_1/04_fourcancer_reactome_hallmark_profile.csv",
+          "bytes": 10790,
+          "sha256": "8613e1fae9707dfe2cbc67912a574c840937a4c96c975a524d4b7c2b9ab8a520"
+        },
+        {
+          "path": "runs/fourcancer_mechanism/360_candidate_frozen_literature_retrieval_v1_0/07_candidate_literature_evidence_matrix.csv",
+          "bytes": 6739,
+          "sha256": "4d29a5f4b92b0c783448a57588d6327513057d73d539e5ec308c9cec62f2a8a1"
+        },
+        {
+          "path": "runs/fourcancer_mechanism/373_eligible_frozen_module_external_replication_v1_0/01_external_replication_results.csv",
+          "bytes": 3859,
+          "sha256": "8dc744c053a01e788244cacc091b5302d788a451c89db9e04bcd5e7d9211b296"
+        },
+        {
+          "path": "runs/fourcancer_mechanism/380B_posthoc_n1_n1cf_module_context_v1_1/06_candidate_n1cf_context_summary.csv",
+          "bytes": 2934,
+          "sha256": "0e47a2ca790b8506db5711b3b9f518cfc9dc899cd3645e7d8c1a5b98b32d9e87"
+        },
+        {
+          "path": "runs/fourcancer_mechanism/380B_posthoc_n1_n1cf_module_context_v1_1/summary.md",
+          "bytes": 10420,
+          "sha256": "07ae17c377142e2f2dd831014a8658a6e3b67eabdfcfe74aae64d6aec3ddb36d"
+        },
+        {
+          "path": "runs/fourcancer_mechanism/390_frozen_inputs_v1_0/09_candidate_literature_aggregation_provisional.csv",
+          "bytes": 7029,
+          "sha256": "da9534f64bd385a960137e402e2f142b7dda0a454a1d7f2653edb65546eef012"
+        },
+        {
+          "path": "runs/multicancer_mechanism/340_rule_based_mechanism_classification_v1_0/02_mechanism_candidates.csv",
+          "bytes": 10320,
+          "sha256": "df528bc10e160187b000a0920b0cea18970c09ac33e0c46ed86c2625d1f57aed"
+        }
+      ],
+      "description": "Frozen discovery, literature, pathway, independent cohort and N1/N1-CF inputs for Step390."
+    },
+    "smoke-baselines-fei-BRCA": {
+      "files": [
+        {
+          "path": "runs/BRCA_results/validation/false_edge_injection/aggregate/base10_final_results/01_all_injected_edges_policy_v2.parquet",
+          "bytes": 3609323,
+          "sha256": "67cdadd5b0250c95ea5fc76b689eee310a9355033124f845147376a179477dd6"
+        },
+        {
+          "path": "runs/BRCA_results/validation/false_edge_injection/aggregate/base10_final_results/06_clean_edge_policy_v2_comparison.parquet",
+          "bytes": 13396030,
+          "sha256": "241bfb164edbea00688e3244b0a69675e9cf63cc33b67c1195759e34494e10a1"
+        },
+        {
+          "path": "runs/BRCA_results/validation/false_edge_injection/runs/ratio10_seed20260729/BRCA_FEI_subtype0_ratio10_seed20260729/01_native_audit/dagma/audited_edges.parquet",
+          "bytes": 35581,
+          "sha256": "b6e0b370c5542f533168e1d254302fbdfab0652f262a6f93556152e454839743"
+        },
+        {
+          "path": "runs/BRCA_results/validation/false_edge_injection/runs/ratio10_seed20260729/BRCA_FEI_subtype0_ratio10_seed20260729/01_native_audit/genie3/audited_edges.parquet",
+          "bytes": 57734,
+          "sha256": "7018566fea470551c7c78a60163083f99c456896b38d586d775d8c3b1dc5e035"
+        },
+        {
+          "path": "runs/BRCA_results/validation/false_edge_injection/runs/ratio10_seed20260729/BRCA_FEI_subtype0_ratio10_seed20260729/01_native_audit/gesubnet/audited_edges.parquet",
+          "bytes": 54022,
+          "sha256": "71a31edd1dcbef2ef99555e1fd1fe5178173f258149d519ae64d2214e4987a51"
+        },
+        {
+          "path": "runs/BRCA_results/validation/false_edge_injection/runs/ratio10_seed20260729/BRCA_FEI_subtype0_ratio10_seed20260729/01_native_audit/giraffe/audited_edges.parquet",
+          "bytes": 38573,
+          "sha256": "3edd666e13c1f99535586b849a436a19258e259155a4b2c93f34383741ca18bf"
+        },
+        {
+          "path": "runs/BRCA_results/validation/false_edge_injection/runs/ratio10_seed20260729/BRCA_FEI_subtype0_ratio10_seed20260729/01_native_audit/grnboost2/audited_edges.parquet",
+          "bytes": 59977,
+          "sha256": "802bf838ca2a60c4a49cd18d1cc5b1a0f67edff7f4c36c612d308277986ac7a7"
+        },
+        {
+          "path": "runs/BRCA_results/validation/false_edge_injection/runs/ratio10_seed20260729/BRCA_FEI_subtype0_ratio10_seed20260729/01_native_audit/grnformer/audited_edges.parquet",
+          "bytes": 68450,
+          "sha256": "165a080793f102ce3cd2a5d90b8e940ea55b37d409064ba50f41073a2899367b"
+        },
+        {
+          "path": "runs/BRCA_results/validation/false_edge_injection/runs/ratio10_seed20260729/BRCA_FEI_subtype0_ratio10_seed20260729/01_native_audit/pearson/audited_edges.parquet",
+          "bytes": 123938,
+          "sha256": "860073e6eaa7eb8939cd21cceeb2949304a35e57fc52e2c7fda08f758f2f1ca7"
+        },
+        {
+          "path": "runs/BRCA_results/validation/false_edge_injection/runs/ratio10_seed20260729/BRCA_FEI_subtype0_ratio10_seed20260729/01_native_audit/regdiffusion/audited_edges.parquet",
+          "bytes": 36289,
+          "sha256": "27498b82a11eb7d0c15805c634c4875610a329227252b2e90ce83b17614f469b"
+        },
+        {
+          "path": "runs/BRCA_results/validation/false_edge_injection/runs/ratio10_seed20260729/BRCA_FEI_subtype0_ratio10_seed20260729/01_native_audit/spearman/audited_edges.parquet",
+          "bytes": 123881,
+          "sha256": "67661e6220393d61e8633b46a6a133ea97dac6d4abb714c044ff8eb31d9eaf34"
+        },
+        {
+          "path": "runs/BRCA_results/validation/false_edge_injection/runs/ratio10_seed20260729/BRCA_FEI_subtype0_ratio10_seed20260729/01_native_audit/wgcna/audited_edges.parquet",
+          "bytes": 107933,
+          "sha256": "508b07515513ce48f5f450aff01805b354323b5e9853de3e24af1c63236738c0"
+        }
+      ],
+      "description": "BRCA frozen FEI Policy v2 tables and the native output of one unit."
+    },
+    "smoke-baselines-fei-GBM": {
+      "files": [
+        {
+          "path": "runs/GBM_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/GBM_FEI_subtype0_ratio10_seed20260729/01_native_audit/dagma/audited_edges.parquet",
+          "bytes": 37591,
+          "sha256": "34551cf0b5d9a91fd331cf416797f279932c840a179dc1c446c8c9736b6ce649"
+        },
+        {
+          "path": "runs/GBM_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/GBM_FEI_subtype0_ratio10_seed20260729/01_native_audit/genie3/audited_edges.parquet",
+          "bytes": 66176,
+          "sha256": "83487f419f0ba9b62398aa5111e97ffb5378ec158f2fef9f17445a969c255c11"
+        },
+        {
+          "path": "runs/GBM_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/GBM_FEI_subtype0_ratio10_seed20260729/01_native_audit/gesubnet/audited_edges.parquet",
+          "bytes": 52504,
+          "sha256": "1bd8229999cfe40dd1fc5982a72a26caef16dd3f262a698eca7badaad44ea240"
+        },
+        {
+          "path": "runs/GBM_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/GBM_FEI_subtype0_ratio10_seed20260729/01_native_audit/giraffe/audited_edges.parquet",
+          "bytes": 37937,
+          "sha256": "a4ce9fc1609657566fbd2f1953032610c791aaca698486d191e7512275bc5cf0"
+        },
+        {
+          "path": "runs/GBM_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/GBM_FEI_subtype0_ratio10_seed20260729/01_native_audit/grnboost2/audited_edges.parquet",
+          "bytes": 69327,
+          "sha256": "686b501f5f0044dfa0caec6b277a5b01e7bd797f68e1b14f3cd95446addfd348"
+        },
+        {
+          "path": "runs/GBM_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/GBM_FEI_subtype0_ratio10_seed20260729/01_native_audit/grnformer/audited_edges.parquet",
+          "bytes": 68316,
+          "sha256": "a54993ee131dd4436fa9cc1e52faed8a17889cef0d035bbe6b1c2cb377cf0771"
+        },
+        {
+          "path": "runs/GBM_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/GBM_FEI_subtype0_ratio10_seed20260729/01_native_audit/pearson/audited_edges.parquet",
+          "bytes": 210270,
+          "sha256": "440db3b0d536fc40475b7747c224e5e2d61a9e61f3c4f4b5716957b3f9d87848"
+        },
+        {
+          "path": "runs/GBM_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/GBM_FEI_subtype0_ratio10_seed20260729/01_native_audit/regdiffusion/audited_edges.parquet",
+          "bytes": 28607,
+          "sha256": "17a03744c39c9b825e03d5933a3da1c0eab49a5c76618cd3d2389cf2d219b3de"
+        },
+        {
+          "path": "runs/GBM_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/GBM_FEI_subtype0_ratio10_seed20260729/01_native_audit/spearman/audited_edges.parquet",
+          "bytes": 207990,
+          "sha256": "d19916f9647e6bdf25c5b90f586149732a2e7199927fff46e2294eafe54d8a50"
+        },
+        {
+          "path": "runs/GBM_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/GBM_FEI_subtype0_ratio10_seed20260729/01_native_audit/wgcna/audited_edges.parquet",
+          "bytes": 193907,
+          "sha256": "3c060743033dae9131374e5e95dfc0902753859629c7493e207d3a844f1126e8"
+        },
+        {
+          "path": "runs/multicancer_fei/270b_fei_policy_v2_reassessment_v1_0/edge_level_clean_retention_policy_v2.parquet",
+          "bytes": 13053349,
+          "sha256": "16e71b1fdecc60c59f0e669bd680a660d2e6e9e4f6d631f135a4ad4a761ffd19"
+        },
+        {
+          "path": "runs/multicancer_fei/270b_fei_policy_v2_reassessment_v1_0/edge_level_injected_relation_records_policy_v2.parquet",
+          "bytes": 1854705,
+          "sha256": "ac5c2cf97e1f5c53b5683814884e61e20015aff5fdd5cd99913132540d10fbda"
+        }
+      ],
+      "description": "GBM frozen FEI Policy v2 tables and the native output of one unit."
+    },
+    "smoke-baselines-fei-LGG": {
+      "files": [
+        {
+          "path": "runs/LGG_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/LGG_FEI_subtype0_ratio10_seed20260729/01_native_audit/dagma/audited_edges.parquet",
+          "bytes": 37561,
+          "sha256": "4a05e390b18d845e86d99d20ac43e415b99d4d64d52e325fd644e3d57a67b61c"
+        },
+        {
+          "path": "runs/LGG_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/LGG_FEI_subtype0_ratio10_seed20260729/01_native_audit/genie3/audited_edges.parquet",
+          "bytes": 62932,
+          "sha256": "1391bbf55e279e047c2bc75c6eb5c0c3496117f175381112244998242b23a771"
+        },
+        {
+          "path": "runs/LGG_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/LGG_FEI_subtype0_ratio10_seed20260729/01_native_audit/gesubnet/audited_edges.parquet",
+          "bytes": 57678,
+          "sha256": "496ee61059003c61f06870b13ced40f22d8396c17378ecca2044a7a700d456ce"
+        },
+        {
+          "path": "runs/LGG_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/LGG_FEI_subtype0_ratio10_seed20260729/01_native_audit/giraffe/audited_edges.parquet",
+          "bytes": 38821,
+          "sha256": "f5f5ab67f70504bdac707f3cb6bd51aba8f3e5eb38f3cdeb3ef2d43eb4eaf725"
+        },
+        {
+          "path": "runs/LGG_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/LGG_FEI_subtype0_ratio10_seed20260729/01_native_audit/grnboost2/audited_edges.parquet",
+          "bytes": 65846,
+          "sha256": "7d581ae999c97294974348c4d741bfe665498ac48b159e288424c353c1d4cb83"
+        },
+        {
+          "path": "runs/LGG_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/LGG_FEI_subtype0_ratio10_seed20260729/01_native_audit/grnformer/audited_edges.parquet",
+          "bytes": 68933,
+          "sha256": "ac7e3be666f04c8181965c634b5754bc36cddb872a72cc245c36e468a49783d2"
+        },
+        {
+          "path": "runs/LGG_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/LGG_FEI_subtype0_ratio10_seed20260729/01_native_audit/pearson/audited_edges.parquet",
+          "bytes": 210876,
+          "sha256": "78dc5d6e86d0576d3cbdd428e7016cea7421666a45a09cd313b10837a5eec036"
+        },
+        {
+          "path": "runs/LGG_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/LGG_FEI_subtype0_ratio10_seed20260729/01_native_audit/regdiffusion/audited_edges.parquet",
+          "bytes": 28515,
+          "sha256": "2981548a7235045341db0976a0631a78adba3d78a855b041bb5cdad9798d3f3f"
+        },
+        {
+          "path": "runs/LGG_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/LGG_FEI_subtype0_ratio10_seed20260729/01_native_audit/spearman/audited_edges.parquet",
+          "bytes": 210020,
+          "sha256": "7c3928f481d5c1fc76c8139c6ce0ec8ff73a74eb0b8b9851402ff4dca9f9aa2d"
+        },
+        {
+          "path": "runs/LGG_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/LGG_FEI_subtype0_ratio10_seed20260729/01_native_audit/wgcna/audited_edges.parquet",
+          "bytes": 194637,
+          "sha256": "5f9df387ce4fb62579f898a18e2f216ab6847b778462e56f22ba49d9c9c8e2f5"
+        },
+        {
+          "path": "runs/multicancer_fei/270b_fei_policy_v2_reassessment_v1_0/edge_level_clean_retention_policy_v2.parquet",
+          "bytes": 13053349,
+          "sha256": "16e71b1fdecc60c59f0e669bd680a660d2e6e9e4f6d631f135a4ad4a761ffd19"
+        },
+        {
+          "path": "runs/multicancer_fei/270b_fei_policy_v2_reassessment_v1_0/edge_level_injected_relation_records_policy_v2.parquet",
+          "bytes": 1854705,
+          "sha256": "ac5c2cf97e1f5c53b5683814884e61e20015aff5fdd5cd99913132540d10fbda"
+        }
+      ],
+      "description": "LGG frozen FEI Policy v2 tables and the native output of one unit."
+    },
+    "smoke-baselines-fei-OV": {
+      "files": [
+        {
+          "path": "runs/OV_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/OV_FEI_subtype0_ratio10_seed20260729/01_native_audit/dagma/audited_edges.parquet",
+          "bytes": 33689,
+          "sha256": "187be05b5c4b329d3a28200cf3644c0fb29336e4bdf1f64363461c579acd79d1"
+        },
+        {
+          "path": "runs/OV_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/OV_FEI_subtype0_ratio10_seed20260729/01_native_audit/genie3/audited_edges.parquet",
+          "bytes": 55635,
+          "sha256": "5165c2d6f05db986514c3fcdbd527d28e138b3f386cb3c0ad520d95522599cc9"
+        },
+        {
+          "path": "runs/OV_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/OV_FEI_subtype0_ratio10_seed20260729/01_native_audit/gesubnet/audited_edges.parquet",
+          "bytes": 51675,
+          "sha256": "8155a5783b1d62aed73a23336c203e972d1d66394fb5ef71084ae910bdbdbadf"
+        },
+        {
+          "path": "runs/OV_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/OV_FEI_subtype0_ratio10_seed20260729/01_native_audit/grnboost2/audited_edges.parquet",
+          "bytes": 56611,
+          "sha256": "140041b5f55929849a11fe4cfe97085a9bd0f61979309706295c947b91c34df1"
+        },
+        {
+          "path": "runs/OV_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/OV_FEI_subtype0_ratio10_seed20260729/01_native_audit/grnformer/audited_edges.parquet",
+          "bytes": 69263,
+          "sha256": "635908a665e85306f53e744cdaa9a94342ca956f73dd84a2a082be874ff20ee8"
+        },
+        {
+          "path": "runs/OV_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/OV_FEI_subtype0_ratio10_seed20260729/01_native_audit/pearson/audited_edges.parquet",
+          "bytes": 209999,
+          "sha256": "df9c6fb0e2effeaf3088dc6ed662b20b0eb906fd72c58cecf1002939ff5fbd99"
+        },
+        {
+          "path": "runs/OV_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/OV_FEI_subtype0_ratio10_seed20260729/01_native_audit/regdiffusion/audited_edges.parquet",
+          "bytes": 28426,
+          "sha256": "eb37388709bd58d70a8d171d5e91253db51f116bc9e97e1c8bca1790bc3b20e9"
+        },
+        {
+          "path": "runs/OV_results_expanded_v1/validation/false_edge_injection/runs/ratio10_seed20260729/OV_FEI_subtype0_ratio10_seed20260729/01_native_audit/spearman/audited_edges.parquet",
+          "bytes": 207434,
+          "sha256": "d6268885907a1e4268cdb5fc61507fa41666921c75426f1ffc664e4adde045f9"
+        },
+        {
+          "path": "runs/multicancer_fei/270b_fei_policy_v2_reassessment_v1_0/edge_level_clean_retention_policy_v2.parquet",
+          "bytes": 13053349,
+          "sha256": "16e71b1fdecc60c59f0e669bd680a660d2e6e9e4f6d631f135a4ad4a761ffd19"
+        },
+        {
+          "path": "runs/multicancer_fei/270b_fei_policy_v2_reassessment_v1_0/edge_level_injected_relation_records_policy_v2.parquet",
+          "bytes": 1854705,
+          "sha256": "ac5c2cf97e1f5c53b5683814884e61e20015aff5fdd5cd99913132540d10fbda"
+        }
+      ],
+      "description": "OV frozen FEI Policy v2 tables and the native output of one unit."
+    }
+  }
+}

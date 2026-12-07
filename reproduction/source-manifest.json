@@ -1,0 +1,400 @@
+{
+  "pinned_helpers": {
+    "scripts/frozen/biological_validation.py": "209bfb82ea4a73b68ea5cf48ae35f2d1af5ffd6be3a08f1b68a8b73f33fe2274",
+    "scripts/frozen/refine_biological_specificity.py": "2491bd959c3d37d8afa29fa05d3c0fa8fca5877b259b6eb375710bea6758a7f7",
+    "scripts/frozen/final_evidence_integration.py": "ea2b375ee0f455a8ee95554ce5d9916c58360cfed096858a4e47a98a74d45abf",
+    "scripts/frozen/evaluate_sgt_policy_v2_holdout.py": "93c0337cc739f32214aae7a1165fa72ea715204256fae3486bd594631fceb944",
+    "scripts/frozen/giraffe_prior_firewall_gate.py": "e67ae27397aee31e292f0d94e05d0fb06978bff7aa161d3f57bbb03263439f44",
+    "scripts/frozen/graph_context_audit.py": "ee11ecc3a7af7e4ddc537f99d29b02bc977d07015efb3ff143971d3282988261"
+  },
+  "source_files": [
+    ".gitattributes",
+    ".gitignore",
+    "README.md",
+    "adapters/__init__.py",
+    "adapters/base.py",
+    "adapters/correlation.py",
+    "adapters/dagma.py",
+    "adapters/gesubnet.py",
+    "adapters/gesubnet_native.py",
+    "adapters/grnformer_native.py",
+    "adapters/tree_grn_unified.py",
+    "adapters/wgcna.py",
+    "bridge/grnformer_bridge_v1_1.py",
+    "candidate_selection/select_candidate_edges_from_multiple_networks.py",
+    "configs/datasets/multicancer_cohorts.json",
+    "configs/synthetic_ground_truth_protocol_v1_1_full_frozen.json",
+    "core/__init__.py",
+    "core/edge_utils.py",
+    "core/exceptions.py",
+    "core/gesubnet_contract.py",
+    "core/gesubnet_preflight.py",
+    "core/output_writer.py",
+    "core/run_manager.py",
+    "core/schema_validator.py",
+    "core/status_utils.py",
+    "core/wgcna_candidates.py",
+    "core/wgcna_python.py",
+    "core/wgcna_stability.py",
+    "docs/GITHUB_REPRODUCTION.md",
+    "docs/shared_native_audit.md",
+    "draw_figure/Source_data.csv",
+    "draw_figure/per_seed_macro_metrics.csv",
+    "model_runners/gesubnet/structural_perturbation.py",
+    "native_audit/__init__.py",
+    "native_audit/__main__.py",
+    "native_audit/adapters.py",
+    "native_audit/engine.py",
+    "native_audit/examples/__init__.py",
+    "native_audit/examples/pearson.py",
+    "native_audit/protocol.py",
+    "reproduction/frozen-inputs.json",
+    "reproduction/legacy_source_paths.json",
+    "reproduction/paper-release-verification.json",
+    "reproduction/smoke-inputs.json",
+    "reproduction/smoke-verification.json",
+    "reproduction/smoke_workflows.py",
+    "reproduction/source-manifest.json",
+    "reproduction/verification.json",
+    "reproduction/verify_assets.py",
+    "requirements-grnboost2.txt",
+    "requirements-r1.txt",
+    "requirements-r2.txt",
+    "requirements-r3a.txt",
+    "requirements-r3a2.txt",
+    "requirements-r3b.txt",
+    "requirements-r3c.txt",
+    "requirements-r4a.txt",
+    "requirements-r4b3.txt",
+    "run_eaaf.py",
+    "schemas/native_statuses.json",
+    "schemas/unified_native_edge_schema.json",
+    "schemas/warning_codes.json",
+    "scripts/adapted_consensus_baseline.py",
+    "scripts/aggregate_expanded10_fei_formal.py",
+    "scripts/alternative_edge_selection_baselines.py",
+    "scripts/apply_brca_paper_policy.py",
+    "scripts/apply_expanded10_sgt_frozen_policy_v2_all_conditions.py",
+    "scripts/arbitration_robustness.py",
+    "scripts/brca_hallmark_module_coherence_policy_v2.py",
+    "scripts/brca_subtype_relevance_policy_v2.py",
+    "scripts/bridge_expanded10_sgt_external_all_conditions.py",
+    "scripts/build_brca_subtype_mechanism_pilot.py",
+    "scripts/build_cross_cancer_fei_policy_v2_summary.py",
+    "scripts/build_expanded10_fei_native_registry.py",
+    "scripts/build_expanded10_sgt_native_registry.py",
+    "scripts/build_false_edge_injection_plan.py",
+    "scripts/build_final_10method_evidence_profile.py",
+    "scripts/build_giraffe_motif_priors.py",
+    "scripts/build_multicancer_fei_injection_plan.py",
+    "scripts/build_multicancer_fei_registry.py",
+    "scripts/build_tree_grn_baselines.py",
+    "scripts/ccn_general.py",
+    "scripts/coffee_borda.py",
+    "scripts/correlation_native_audit.py",
+    "scripts/dagma_formal_native.py",
+    "scripts/dagma_native_audit.py",
+    "scripts/dream4_legacy_launch.py",
+    "scripts/dream4_multiseed.py",
+    "scripts/dream4_multiseed_core.py",
+    "scripts/dream5_average_rank.py",
+    "scripts/eaaf_release_paths.py",
+    "scripts/eligible_frozen_module_external_replication.py",
+    "scripts/evaluate_expanded10_sgt_policy_v2_holdout.py",
+    "scripts/expanded10_full_audit_baseline.py",
+    "scripts/expanded10_sgt_graph_context.py",
+    "scripts/expanded10_sgt_new3_formal_native.py",
+    "scripts/expanded4_false_edge_injection.py",
+    "scripts/expanded4_fei_native.py",
+    "scripts/expanded4_fei_rewrite_batch.py",
+    "scripts/external_cohort_acquisition_harmonization.py",
+    "scripts/external_internal_subtype_transfer.py",
+    "scripts/external_replication_eligibility_gate.py",
+    "scripts/false_edge_all_subtypes.py",
+    "scripts/false_edge_injection_native_pilot.py",
+    "scripts/fei_common_v1.py",
+    "scripts/final_expanded_graph_context.py",
+    "scripts/final_n1_cf_integration.py",
+    "scripts/fix_external_sample_eligibility.py",
+    "scripts/fourcancer_candidate_frozen_literature_retrieval.py",
+    "scripts/fourcancer_mechanism_evidence_synthesis.py",
+    "scripts/fourcancer_reactome_hallmark_corroboration.py",
+    "scripts/freeze_base10_fei.py",
+    "scripts/freeze_canonical_inputs_and_method_preflight.py",
+    "scripts/freeze_cross_cancer_giraffe_prior_policy.py",
+    "scripts/frozen/biological_validation.py",
+    "scripts/frozen/evaluate_sgt_policy_v2_holdout.py",
+    "scripts/frozen/final_evidence_integration.py",
+    "scripts/frozen/giraffe_prior_firewall_gate.py",
+    "scripts/frozen/graph_context_audit.py",
+    "scripts/frozen/refine_biological_specificity.py",
+    "scripts/generate_gesubnet_candidates_multicancer.py",
+    "scripts/gesubnet_native_audit.py",
+    "scripts/giraffe_formal_fullfit.py",
+    "scripts/giraffe_formal_fullfit_generic.py",
+    "scripts/giraffe_native_audit.py",
+    "scripts/giraffe_native_audit_generic.py",
+    "scripts/grnformer_native_audit.py",
+    "scripts/grnformer_native_audit_generic.py",
+    "scripts/multicancer_audit.py",
+    "scripts/multicancer_audit_core_module_discovery.py",
+    "scripts/multicancer_evidence_aware_benchmark.py",
+    "scripts/multicancer_external_validation.py",
+    "scripts/multicancer_fei_external_validation.py",
+    "scripts/multicancer_fei_final_integration.py",
+    "scripts/multicancer_fei_graph_context.py",
+    "scripts/multicancer_fei_native.py",
+    "scripts/multicancer_fei_preflight.py",
+    "scripts/multicancer_final_integration.py",
+    "scripts/multicancer_graph_context.py",
+    "scripts/multicancer_independent_cohort_transfer_preflight.py",
+    "scripts/multicancer_posthoc_n1_n1cf_module_context.py",
+    "scripts/multicancer_reactome_enrichment.py",
+    "scripts/multicancer_rule_based_mechanism_classification.py",
+    "scripts/multicancer_same_size_random_controls.py",
+    "scripts/multicancer_subtype_expression_specificity.py",
+    "scripts/plot_final_policy_v2.py",
+    "scripts/policy_v2_independent_replication.py",
+    "scripts/preflight_expanded10_synthetic_truth.py",
+    "scripts/prepare_and_gate_expanded10_sgt_new4.py",
+    "scripts/prepare_dream4_sgt_assets.py",
+    "scripts/prepare_gesubnet_candidates_generic.py",
+    "scripts/pure_expanded10_full_audit_and_fei_eval.py",
+    "scripts/pure_expanded10_graph_context.py",
+    "scripts/reevaluate_base10_fei_with_frozen_policy_v2.py",
+    "scripts/reevaluate_multicancer_fei_policy_v2.py",
+    "scripts/regdiffusion_formal_fullfit.py",
+    "scripts/regdiffusion_formal_fullfit_generic.py",
+    "scripts/regdiffusion_native_audit.py",
+    "scripts/regdiffusion_native_audit_generic.py",
+    "scripts/register_ten_model_roster.py",
+    "scripts/resolve_expression_supported_universe.py",
+    "scripts/resolve_multicancer_n1_n1cf_provenance.py",
+    "scripts/seidr_irp.py",
+    "scripts/sgt_full9_ablation.py",
+    "scripts/sgt_full9_component_complementarity.py",
+    "scripts/sgt_full9_end_to_end_module_ablation.py",
+    "scripts/stability_common_universe.py",
+    "scripts/supervised_score_arbitration.py",
+    "scripts/tree_grn_native_audit_unified.py",
+    "scripts/validate_frozen_expanded4_fei_plan.py",
+    "scripts/wgcna_candidate_generation.py",
+    "scripts/wgcna_native_audit.py",
+    "scripts/wgcna_network_construction.py",
+    "scripts/wgcna_power_stability.py",
+    "tests/test_eaaf_release_portability.py",
+    "tests/test_shared_native_audit.py",
+    "tests/test_workflow_entrypoint.py",
+    "tree_grn/compare_grnboost2_runs.py",
+    "tree_grn/compare_tree_grn_runs.py",
+    "tree_grn/postprocess_tree_grn_audit_metrics_v2.py",
+    "tree_grn/run_genie3_all_subtypes.py",
+    "tree_grn/run_genie3_baseline.py",
+    "tree_grn/run_grnboost2_all_subtypes.py",
+    "tree_grn/run_grnboost2_baseline.py",
+    "tree_grn/run_tree_grn_native_audit_pilot.py",
+    "tree_grn/run_tree_grn_predictive_necessity_v2.py"
+  ],
+  "cleanup": {
+    "renamed_files": 113,
+    "redundant_comments_removed": 350
+  },
+  "prior_release_metadata": {
+    "patches": [
+      {
+        "path": "scripts/127B_run_generic_multicancer_native_pipeline_v1_17_3.py",
+        "origin_sha256": "9a819137b41d01f2010b0467200f6077897aa8d70d09f25f762acaf70203bec3",
+        "release_sha256": "92db2b6a82c541fab64795753f3a2c62885b6f06a534a34f3570bd2ae86c4917"
+      },
+      {
+        "path": "scripts/fei_common_v1.py",
+        "origin_sha256": "b027d20434c49aaf8011e9b66a0a93c0992a69366c38702583286029bb6508e6",
+        "release_sha256": "28f47e4d8736f15798b075d01c1dfa6f11d5f2f81f4959af41aee542d602995f"
+      },
+      {
+        "path": "scripts/111C_run_expanded4_fei_native_v1_1.py",
+        "origin_sha256": "0df1469cdc4b07662b340beb877c5d852deff6f8502b878269e8960348107460",
+        "release_sha256": "86ab85d3e7453a43fb54b7681c43504239197678893d172ce1a51c3e4b851274"
+      },
+      {
+        "path": "scripts/111E_run_pure_expanded10_full_audit_and_fei_eval_v1.py",
+        "origin_sha256": "992ef170b752c2e2a6c80a21871227c47897ce48e4f39b4ee6ec4523834e776c",
+        "release_sha256": "1c56ab9b62a92bda183482051e81eaa7d28f3d74261795fba8aaac47d9d3aba5"
+      },
+      {
+        "path": "scripts/111G_aggregate_expanded10_fei_formal_v1_0.py",
+        "origin_sha256": "538f4a33e87c3ee72fded87ebecd12b839fdf519d9f8990698c635c293963150",
+        "release_sha256": "d3c8e2c322a0e9393f5de7b510e71de7e54cda56cf2f2268fb683ecea183b963"
+      },
+      {
+        "path": "scripts/111I_reevaluate_base10_fei_with_frozen_policy_v2_v1_0.py",
+        "origin_sha256": "a22dfe32feea76acc5067f5511ef67f83433b90fb937cfb3ab6eefb6298704d5",
+        "release_sha256": "5216f35fa356910a66b928bb3db5cd5c50efc0c762560bdf8a76cfd31586147d"
+      },
+      {
+        "path": "scripts/111J_freeze_base10_fei_v1_0.py",
+        "origin_sha256": "d61410244df7ce42d67e41dc161ed8c1e9f57d6241181b8a3e62f2b19f5f9898",
+        "release_sha256": "cb395979296a789f45030e0146dc6f429e9c31cfd1a52a138419663fe6178b52"
+      },
+      {
+        "path": "scripts/112D_run_expanded10_sgt_new3_formal_native_v1_1.py",
+        "origin_sha256": "57496384acb0649a862e645317e38252e60c82a668642b6f66b3c10036606b3a",
+        "release_sha256": "c610b0fd32bdd9db7744d7a86599cd13a0d606242a86ad947fd5c3ad4bfe8873"
+      },
+      {
+        "path": "scripts/113_multiseed_core_v1_1.py",
+        "origin_sha256": "eb2ea3a39c19d651aa16315faff94e92295f21b940bd71dafe03e60b2071ddf1",
+        "release_sha256": "4e4c4897c30bb94572c06165174ee78f42cc07f281edce3c0089a0e8921aedd6"
+      },
+      {
+        "path": "scripts/113_run_expanded9_sgt_multiseed_v1_1.py",
+        "origin_sha256": "f771e07cb11caae235f554b51cbd222d76a5ec88a5eb67150a09f95b60c057d2",
+        "release_sha256": "d88d9911d785a5450bf6775f45fc0edd3aca61c95c8501dbe4a1021e5c27044f"
+      },
+      {
+        "path": "scripts/113_run_expanded9_sgt_full9_multiseed_v2_1.py",
+        "origin_sha256": "3316404ad58865ee94986fe20a1e06f84a81099d81cdf3251fd1dae80979c0e8",
+        "release_sha256": "72fb5b1394d3ecaa18ee06db2b84a8df7cb6c35f96fca9a7fc27f2c58690f238"
+      },
+      {
+        "path": "scripts/126D_build_giraffe_motif_priors_v1_0.py",
+        "origin_sha256": "01ebca62c17961cbc2f733cc8f2e80dbb604813477386e6b3d288e9c00a7bbc7",
+        "release_sha256": "0b8349f93927abdaed1471291114fae0d1646281d68099d0fa9c408a23a5eb60"
+      },
+      {
+        "path": "scripts/200_run_multicancer_fei_preflight_v1_1.py",
+        "origin_sha256": "ff409fa9c5adea48ed217080c5beb429388ef14f52490abdd5f8f29091223696",
+        "release_sha256": "776a33447fe4e6e0b91983975d8b1cabb4f593f109cbdfd23276fa0bff40013d"
+      },
+      {
+        "path": "scripts/210_build_multicancer_fei_injection_plan_v1_2.py",
+        "origin_sha256": "615a24e32d77492dfb072b605e6dedef2177110131ddf005ae4a5406cfe27d81",
+        "release_sha256": "6a2649b06843118e1d545d8ada8834a3785e46cf04fd229cfd8495745730c574"
+      },
+      {
+        "path": "scripts/220_run_multicancer_fei_native_v1_9.py",
+        "origin_sha256": "362ba4cfaa433e20d272d53e6ef9c3791edc5f654d92d906f120c15ff0a91887",
+        "release_sha256": "7a2c876d8b1753b70fb204b4e037a3abb3a300943fef728508639c07cd037724"
+      },
+      {
+        "path": "scripts/230_build_multicancer_fei_registry_v1_6.py",
+        "origin_sha256": "991450af5f55fffc1ac3500f50445a9e9b310f71f10096e53ed487632ea18f3c",
+        "release_sha256": "6c31b2d4762f02697c3f71a3c77ba048e045860fe60719a751e798b23a707de4"
+      },
+      {
+        "path": "scripts/240_run_multicancer_fei_graph_context_v1_2.py",
+        "origin_sha256": "7d77b2950b9e3e66e56cc1f9870b04995eda034bcd60cca8a29b4aa040e60611",
+        "release_sha256": "4074d4e4b5fc49f1765f5a43fb8ad005ef0af024b6690d2abc57cab183c42c7a"
+      },
+      {
+        "path": "scripts/250_run_multicancer_fei_external_validation_v1_0.py",
+        "origin_sha256": "2774112bfb64c430af3ba7fa93ec45a5c43465e58e3f614c9a4ba43aec14a50f",
+        "release_sha256": "818f450272179f04bf29cb1b312140264d26f0028cb5878577649666dd81d97e"
+      },
+      {
+        "path": "scripts/260_run_multicancer_fei_final_integration_v1_0.py",
+        "origin_sha256": "90a2e6ee40a3bf96cfa09d28597884bedc1938215c6284341c825be1ae071410",
+        "release_sha256": "68671d46c49136f8a161fb700704d0682bbe488611ac7364c4f469d305aaa79e"
+      },
+      {
+        "path": "scripts/270b_reevaluate_multicancer_fei_policy_v2_v1_0.py",
+        "origin_sha256": "190b5df5a03a88be4b56969985aa933ed69bf4b074052948f6afcb83f683bb30",
+        "release_sha256": "3afe5bcaf04a1fbf0590d6d4195b6ca1266562e28bcf4fb85eb4e369ac7129a2"
+      },
+      {
+        "path": "scripts/111A_validate_frozen_expanded4_fei_plan_v1_1.py",
+        "origin_sha256": "9f2bb98b54e53978f47a8e478cb034fb463e6aeb523cb0994c148725c18f0cd0",
+        "release_sha256": "f2c8f6d60b93cd281c5a7881922c8e40ec87e1fdd1832fe314ee60beb1af48a8"
+      },
+      {
+        "path": "scripts/111F_run_expanded4_fei_rewrite_batch_v1_2.py",
+        "origin_sha256": "dcff498c2a28c21309585a3463e81b7b73b6ae3f22c73391219112622fe4a802",
+        "release_sha256": "ad1bc113cf76b7daa61e564c3574121868bd72207bdec3f7840c40fae7ab997e"
+      }
+    ],
+    "unified_entry_changes": [
+      {
+        "path": ".gitignore",
+        "dec03_sha256": "f117ed84086fb18d0d1ef6abb23decd791ae98cf8bda9fd48baf8387ecd22667",
+        "release_sha256": "507075d320f4f6335660916c9a4a4e8788e6c0704ac3d7fa8186bc56dd3fa985"
+      },
+      {
+        "path": "README.md",
+        "dec03_sha256": "3be6178ae78ec0d8257eeaf44c450ac4aae0329fcf4b42b48cabe0efd7df5e21",
+        "release_sha256": "0e202eb0eb60d82a32f8d2480394625a0274ea36c4d32c34ec8df775d44e7e49"
+      },
+      {
+        "path": "docs/GITHUB_REPRODUCTION.md",
+        "dec03_sha256": "02a1b3ca0d6bdc75ce1b3268bfbbb8652aa8652239fb0a26d0ebced36100b8ad",
+        "release_sha256": "8d0047ff4fe341b70d13c1e8191f7c9962b737cccf763b517da242f71402ca36"
+      },
+      {
+        "path": "reproduction/smoke-inputs.json",
+        "dec03_sha256": null,
+        "release_sha256": "6bdabcd4967e495e444c017a23845b379364bb8a14ad4775120dacf1a78307fe"
+      },
+      {
+        "path": "reproduction/smoke-verification.json",
+        "dec03_sha256": null,
+        "release_sha256": "7fe72c19cf7946da41fea44d18cd87dd0865b782993dee10d42bed99b8b901a9"
+      },
+      {
+        "path": "reproduction/smoke_workflows.py",
+        "dec03_sha256": null,
+        "release_sha256": "1f7201cefa533dcceaaeddf3941f25ab54cfeec56e4f2ce743f0ffaf5020415f"
+      },
+      {
+        "path": "run_eaaf.py",
+        "dec03_sha256": null,
+        "release_sha256": "2eb43f4f9946f3d1e039959e8d897a86d58f5bc82b78b1353e5874adefd48334"
+      },
+      {
+        "path": "scripts/110B_run_expanded10_full_audit_baseline_v1.py",
+        "dec03_sha256": "5683768f3f501106b877f826695de2c4e2a6d894a1f19596ef8a130dbde16ed0",
+        "release_sha256": "968bd85ef4c1db84fcfea606db7e01551619d3fb5cafd08cfbe05b487c978fba"
+      },
+      {
+        "path": "scripts/111A_validate_frozen_expanded4_fei_plan_v1_1.py",
+        "dec03_sha256": "45baf3417da005d96af7fdc90086d07291210e9266a3c3d822d248614232c10f",
+        "release_sha256": "f2c8f6d60b93cd281c5a7881922c8e40ec87e1fdd1832fe314ee60beb1af48a8"
+      },
+      {
+        "path": "scripts/111F_run_expanded4_fei_rewrite_batch_v1_2.py",
+        "dec03_sha256": "badce7993480ddc656bd1318099d9b4b4b08c457991132f082a83d99cd58a858",
+        "release_sha256": "ad1bc113cf76b7daa61e564c3574121868bd72207bdec3f7840c40fae7ab997e"
+      },
+      {
+        "path": "scripts/114_run_sgt_full9_ablation_v1_1.py",
+        "dec03_sha256": "57509bdce66755f4d24f17539c6293f3e7be761e6a4c4a135e05d1065883c30e",
+        "release_sha256": "4e36329a74d9ba2587c3792e05fb4a1425f10ab2c5cc9a217e01542fdce0fbd9"
+      },
+      {
+        "path": "scripts/115_run_sgt_full9_end_to_end_module_ablation_v1_2.py",
+        "dec03_sha256": "10533e53a488dfb37e69f3fc0ecbc9c86895f2679bf0185dfbe26c6c6a8883ba",
+        "release_sha256": "002c73035781ab3443220911d1729318ba97803b857c0266721b18eb295b0c2d"
+      },
+      {
+        "path": "scripts/116_run_sgt_full9_component_complementarity_v1_0.py",
+        "dec03_sha256": "ebda67a9b9b41a8f8e0ece1fd7b7bb628ac4a1df05986e859927441c43359cef",
+        "release_sha256": "67039f3482c4a4a4c9413e2b7ea183f00bf93450f7895d0a12f85cf579c1cc60"
+      },
+      {
+        "path": "scripts/step400_run_alternative_edge_selection_baselines_v1_6_1.py",
+        "dec03_sha256": "3faf050fbdf7de23138595a8b1d5751c40dab981706085272ab7bbb086a787a4",
+        "release_sha256": "03aae2aa80bf7548238629c6a4e914737c7563ae1d7ebe1f4a6a27d286ac1058"
+      },
+      {
+        "path": "scripts/step410b_run_arbitration_robustness_v1_0.py",
+        "dec03_sha256": "0153209b15081a7801c79b40e33fecf7162eb1fb50f1a53270dd1ce409fdf153",
+        "release_sha256": "a6db44790a46de8058f3c0235c64fdf3a43d4dc2f15957a832c8d931ac73e6f6"
+      },
+      {
+        "path": "tests/test_workflow_entrypoint.py",
+        "dec03_sha256": null,
+        "release_sha256": "f501287791f0e532553fe803d528abfc110e68af6db4a26b50669005ccb86de4"
+      }
+    ]
+  },
+  "data_manifest": "reproduction/data-manifest.json",
+  "data_files": 940
+}

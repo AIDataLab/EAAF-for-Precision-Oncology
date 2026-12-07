@@ -1,0 +1,25 @@
+{
+  "schema_version": "2.0.0",
+  "native_statuses": {
+    "HIGH_NATIVE_RELIABILITY": {
+      "level": 3,
+      "meaning": "The edge has strong and stable support under the native logic of its source method."
+    },
+    "INTERMEDIATE_NATIVE_RELIABILITY": {
+      "level": 2,
+      "meaning": "The edge has partial native support, but one or more stability criteria are not sufficiently strong."
+    },
+    "LOW_NATIVE_RELIABILITY": {
+      "level": 1,
+      "meaning": "At least one important native basis is unstable or weak."
+    },
+    "INSUFFICIENT_EVIDENCE": {
+      "level": 0,
+      "meaning": "The audit could not obtain enough valid evidence to make a reliability judgement."
+    },
+    "AUDIT_FAILED": {
+      "level": -1,
+      "meaning": "The edge or method could not be audited because of an execution, input or model error."
+    }
+  }
+}

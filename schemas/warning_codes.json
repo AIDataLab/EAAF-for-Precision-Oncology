@@ -1,0 +1,40 @@
+{
+  "schema_version": "2.0.0",
+  "generic_warning_codes": {
+    "SELECTION_UNSTABLE": "The edge is rarely selected again under repeated reconstruction.",
+    "SCORE_UNSTABLE": "The network-specific edge score varies substantially.",
+    "RANK_UNSTABLE": "The edge rank is unstable under repeated reconstruction.",
+    "SIGN_OR_DIRECTION_UNSTABLE": "The correlation sign or regulatory direction is unstable.",
+    "SAMPLE_REMOVAL_SENSITIVE": "The edge evidence decreases markedly after sample removal.",
+    "POTENTIAL_OUTLIER_DRIVEN": "The edge may be driven by a small number of samples.",
+    "SMALL_SUBTYPE_WARNING": "The subtype sample size is small and uncertainty is elevated.",
+    "MISSING_NATIVE_METRIC": "One or more expected method-specific metrics are unavailable.",
+    "INVALID_EDGE_ENDPOINT": "At least one edge endpoint is absent from the gene universe.",
+    "DUPLICATE_EDGE": "The canonical edge occurs more than once in the same method.",
+    "NONFINITE_VALUE": "The audit result contains NaN or infinite numeric values.",
+    "AUDIT_EXECUTION_ERROR": "The audit failed during method execution."
+  },
+  "method_specific_warning_examples": {
+    "wgcna": [
+      "MODULE_UNSTABLE",
+      "TOM_UNSTABLE",
+      "ADJACENCY_UNSTABLE",
+      "MODULE_ASSIGNMENT_MISSING"
+    ],
+    "correlation": [
+      "CORRELATION_UNSTABLE",
+      "SIGN_UNSTABLE",
+      "SUBGROUP_DRIVEN"
+    ],
+    "tree_based_grn": [
+      "IMPORTANCE_UNSTABLE",
+      "DIRECTION_UNSTABLE",
+      "SEED_SENSITIVE"
+    ],
+    "gesubnet": [
+      "LOW_STRUCTURAL_NECESSITY",
+      "FEATURE_OR_PRIOR_DOMINATED",
+      "NEIGHBORHOOD_UNSTABLE"
+    ]
+  }
+}

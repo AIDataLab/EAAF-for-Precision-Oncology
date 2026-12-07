@@ -1,0 +1,272 @@
+{
+  "date": "2026-12-07",
+  "environment": {
+    "system": "Linux",
+    "python": "3.11.6",
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "2.3.3",
+      "pyarrow": "25.0.0",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.1",
+      "tabulate": "0.10.0"
+    }
+  },
+  "unit_tests": 19,
+  "workflow_invocations": [
+    {
+      "mode": "native",
+      "dataset": "SYNTHETIC",
+      "status": "PASS",
+      "stages": [
+        "native-smoke"
+      ]
+    },
+    {
+      "mode": "audit",
+      "dataset": "SYNTHETIC",
+      "status": "PASS",
+      "stages": [
+        "smoke-core"
+      ]
+    },
+    {
+      "mode": "audit",
+      "dataset": "BRCA",
+      "status": "PASS",
+      "stages": [
+        "smoke-core",
+        "105"
+      ]
+    },
+    {
+      "mode": "benchmark",
+      "dataset": "SYNTHETIC",
+      "status": "PASS",
+      "stages": [
+        "smoke-core",
+        "smoke-benchmark"
+      ]
+    },
+    {
+      "mode": "benchmark",
+      "dataset": "ALL",
+      "status": "PASS",
+      "stages": [
+        "smoke-core",
+        "105",
+        "127B-GBM",
+        "127B-LGG",
+        "127B-OV",
+        "smoke-benchmark"
+      ]
+    },
+    {
+      "mode": "fei",
+      "dataset": "SYNTHETIC",
+      "status": "PASS",
+      "stages": [
+        "220-smoke-SYNTHETIC"
+      ]
+    },
+    {
+      "mode": "fei",
+      "dataset": "ALL",
+      "status": "PASS",
+      "stages": [
+        "220-smoke-BRCA",
+        "220-smoke-GBM",
+        "220-smoke-LGG",
+        "220-smoke-OV",
+        "111F-plan"
+      ]
+    },
+    {
+      "mode": "fei-summary",
+      "dataset": "ALL",
+      "status": "PASS",
+      "stages": [
+        "280B"
+      ]
+    },
+    {
+      "mode": "dream4",
+      "dataset": "DREAM4",
+      "status": "PASS",
+      "stages": [
+        "113-preflight",
+        "113"
+      ]
+    },
+    {
+      "mode": "dream4-holdout",
+      "dataset": "DREAM4",
+      "status": "PASS",
+      "stages": [
+        "112I"
+      ]
+    },
+    {
+      "mode": "ablation",
+      "dataset": "DREAM4",
+      "status": "PASS",
+      "stages": [
+        "114",
+        "115",
+        "116"
+      ]
+    },
+    {
+      "mode": "baselines",
+      "dataset": "ALL",
+      "status": "PASS",
+      "stages": [
+        "400-DREAM4",
+        "400-BRCA",
+        "400-GBM",
+        "400-LGG",
+        "400-OV"
+      ]
+    },
+    {
+      "mode": "rank-baselines",
+      "dataset": "ALL",
+      "status": "PASS",
+      "stages": [
+        "420-DREAM4",
+        "430-DREAM4",
+        "440-DREAM4",
+        "450-DREAM4",
+        "460-DREAM4",
+        "420-BRCA",
+        "430-BRCA",
+        "440-BRCA",
+        "450-BRCA",
+        "460-BRCA",
+        "420-GBM",
+        "430-GBM",
+        "440-GBM",
+        "450-GBM",
+        "460-GBM",
+        "420-LGG",
+        "430-LGG",
+        "440-LGG",
+        "450-LGG",
+        "460-LGG",
+        "420-OV",
+        "430-OV",
+        "440-OV",
+        "450-OV",
+        "460-OV"
+      ]
+    },
+    {
+      "mode": "arbitration",
+      "dataset": "DREAM4",
+      "status": "PASS",
+      "stages": [
+        "410",
+        "410B"
+      ]
+    },
+    {
+      "mode": "mechanism",
+      "dataset": "ALL",
+      "status": "PASS",
+      "stages": [
+        "390"
+      ]
+    }
+  ],
+  "verified_outputs": {
+    "brca_registry": {
+      "methods": 10,
+      "rows": 12806
+    },
+    "multicancer_step150_rows": {
+      "GBM": 5125,
+      "LGG": 2783,
+      "OV": 2765
+    },
+    "degree_matched_null_repeats": 1,
+    "synthetic_fei_units": {
+      "BRCA": {
+        "method": "pearson",
+        "rows": 3,
+        "ratio_pct": 5.0,
+        "seed": 20260729,
+        "subtype": 0
+      },
+      "GBM": {
+        "method": "pearson",
+        "rows": 3,
+        "ratio_pct": 5.0,
+        "seed": 20260729,
+        "subtype": 0
+      },
+      "LGG": {
+        "method": "pearson",
+        "rows": 3,
+        "ratio_pct": 5.0,
+        "seed": 20260729,
+        "subtype": 0
+      },
+      "OV": {
+        "method": "pearson",
+        "rows": 3,
+        "ratio_pct": 5.0,
+        "seed": 20260729,
+        "subtype": 0
+      }
+    },
+    "brca_frozen_fei_plan_units": 4,
+    "ablation_validation": {
+      "114": "PASS",
+      "115": "PASS",
+      "116": "PASS"
+    },
+    "step400_preflight": {
+      "DREAM4": {
+        "passed_units": 4,
+        "outer_seeds": [
+          20260729
+        ]
+      },
+      "BRCA": {
+        "passed_units": 1,
+        "outer_seeds": [
+          20260729
+        ]
+      },
+      "GBM": {
+        "passed_units": 1,
+        "outer_seeds": [
+          20260729
+        ]
+      },
+      "LGG": {
+        "passed_units": 1,
+        "outer_seeds": [
+          20260729
+        ]
+      },
+      "OV": {
+        "passed_units": 1,
+        "outer_seeds": [
+          20260729
+        ]
+      }
+    },
+    "mechanism_candidate_rows": 17
+  },
+  "archived_inputs": [
+    "frozen-inputs.json",
+    "smoke-inputs.json"
+  ],
+  "not_reexecuted": [
+    "full model retraining",
+    "full FEI grid and all its stages",
+    "upstream clinical mechanism discovery and manual literature review",
+    "BRCA Step420B and METABRIC Step420D"
+  ]
+}

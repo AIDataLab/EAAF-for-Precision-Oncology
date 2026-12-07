@@ -1,0 +1,226 @@
+{
+  "schema_name": "UnifiedNativeAuditEdge",
+  "schema_version": "2.0.0",
+  "description": "Common edge-level output schema shared by all native audit methods.",
+  "required_fields": [
+    "run_id",
+    "dataset",
+    "subtype",
+    "method",
+    "gene_a",
+    "gene_b",
+    "edge_key",
+    "directed",
+    "candidate_rank",
+    "base_edge_score",
+    "native_status",
+    "warning_codes",
+    "audit_version"
+  ],
+  "fields": {
+    "run_id": {
+      "type": "string",
+      "description": "Unique identifier of one complete audit run."
+    },
+    "dataset": {
+      "type": "string",
+      "description": "Dataset name, for example BRCA."
+    },
+    "subtype": {
+      "type": [
+        "integer",
+        "string"
+      ],
+      "description": "Cancer subtype identifier."
+    },
+    "method": {
+      "type": "string",
+      "description": "Network construction method, such as pearson, spearman, wgcna, genie3, grnboost2 or gesubnet."
+    },
+    "network_variant": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Optional method configuration or network variant."
+    },
+    "gene_a": {
+      "type": "string",
+      "description": "First endpoint of the edge."
+    },
+    "gene_b": {
+      "type": "string",
+      "description": "Second endpoint of the edge."
+    },
+    "edge_key": {
+      "type": "string",
+      "description": "Canonical edge identifier. Undirected edges are alphabetically normalized."
+    },
+    "directed": {
+      "type": "boolean",
+      "description": "Whether the edge is directed."
+    },
+    "candidate_rank": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Rank in the original candidate network."
+    },
+    "base_edge_score": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Original network-specific edge score."
+    },
+    "base_edge_score_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Meaning of base_edge_score, such as correlation, TOM, importance or model contribution."
+    },
+    "selection_rate": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "range": [
+        0.0,
+        1.0
+      ],
+      "description": "Fraction of repeated reconstructions in which the edge is selected again."
+    },
+    "score_mean": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Mean edge score over repeated reconstruction."
+    },
+    "score_std": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Standard deviation over repeated reconstruction."
+    },
+    "score_stability": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "range": [
+        0.0,
+        1.0
+      ],
+      "description": "Normalized stability of the native edge score."
+    },
+    "rank_stability": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "range": [
+        0.0,
+        1.0
+      ],
+      "description": "Stability of the edge ranking."
+    },
+    "sign_direction_consistency": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "range": [
+        0.0,
+        1.0
+      ],
+      "description": "Consistency of correlation sign or regulatory direction."
+    },
+    "sample_removal_retention": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Retention of the native edge evidence after deleting samples."
+    },
+    "sample_dependency_score": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "range": [
+        0.0,
+        1.0
+      ],
+      "description": "Dependence on a small number of samples. A larger value indicates greater risk."
+    },
+    "native_score": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "range": [
+        0.0,
+        1.0
+      ],
+      "description": "Optional calibrated native audit score. It is not interpreted as biological truth probability."
+    },
+    "native_status": {
+      "type": "string",
+      "description": "Unified native audit status."
+    },
+    "warning_codes": {
+      "type": "array[string]",
+      "description": "Machine-readable audit warnings."
+    },
+    "evidence_scope": {
+      "type": [
+        "array[string]",
+        "null"
+      ],
+      "description": "What aspects of reliability are covered by this audit."
+    },
+    "method_specific_metrics": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "Network-specific native metrics, such as WGCNA TOM or GeSuBNet necessity."
+    },
+    "n_samples": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Number of samples used for the subtype."
+    },
+    "n_bootstrap": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Number of bootstrap repetitions."
+    },
+    "n_delete_repeats": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Number of sample-removal repetitions."
+    },
+    "random_seed": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Primary random seed."
+    },
+    "audit_version": {
+      "type": "string",
+      "description": "Version of the native audit implementation."
+    }
+  }
+}
