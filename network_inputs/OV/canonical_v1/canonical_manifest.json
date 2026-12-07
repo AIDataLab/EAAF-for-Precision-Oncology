@@ -1,0 +1,50 @@
+{
+  "dataset": "OV",
+  "created_utc": "2026-09-29T01:50:04.012355+00:00",
+  "source_hashes_verified": true,
+  "source_files": {
+    "node": "/data/WJR/GeSubNet/data/OV/OV_node.csv",
+    "label": "/data/WJR/GeSubNet/data/OV/OV-label_num.csv",
+    "prior_edge": "/data/WJR/GeSubNet/data/OV/OV_edges.csv"
+  },
+  "source_sha256": {
+    "node": "aaeebf861259f7ca3e7870de55ca13b400d050828a3cd010291c78d3dea63eb2",
+    "label": "83274b219e5dd63ae0a056840d2e18743d9d0f355e3d24766fc6dd0ca21cd9b5",
+    "prior": "5dd3653a96daa9732cbd0547e9803adf4b1f6b10e3089fed3100d2bf48198848"
+  },
+  "label_source_column": "subtype",
+  "gene_count": 109,
+  "sample_count": 291,
+  "subtype_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "subtype_counts": {
+    "0": 66,
+    "1": 81,
+    "2": 68,
+    "3": 76
+  },
+  "canonical_outputs": {
+    "expression": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/network_inputs/OV/canonical_v1/OV_expression_sample_by_gene.csv",
+      "sha256": "e9a9dcbf54650477491a09f116f53dc1854bf6241e1eac0d313cc9e5142fb2c5"
+    },
+    "labels": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/network_inputs/OV/canonical_v1/OV_sample_labels.csv",
+      "sha256": "5c8babdbbbd6d62060f2a6f0393a165bf6115aafecd6eb2b6c6c1fe6040df492"
+    },
+    "genes": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/network_inputs/OV/canonical_v1/OV_gene_universe.txt",
+      "sha256": "99cd5e35a12ec6fc5525bfcac1dd5db33f9bf978f1c2cabed16209a0f1b1e38f"
+    },
+    "mapped_prior": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/network_inputs/OV/canonical_v1/OV_gesubnet_prior_edges_mapped.csv",
+      "sha256": "3c1b307fc25fd40a00e49df5e8dca6cf7fda5457ed24d039f86b1b33bd9098e7"
+    }
+  },
+  "brca_rows_reused": false,
+  "brca_gene_universe_forced": false
+}

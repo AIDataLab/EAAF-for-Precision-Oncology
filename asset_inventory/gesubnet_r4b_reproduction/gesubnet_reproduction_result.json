@@ -1,0 +1,28 @@
+{
+  "legacy_engine": "/data/WJR/gesubnet_agent/1_native_gen_network_explainer/01_native_audit/gesubnet/3_native_gesubnet_structural_perturb_explainer.py",
+  "legacy_table": "/data/WJR/gesubnet_agent/1_native_gen_network_explainer/BRCA/native_correlation_explainer/summary/target_excluded_all_native_gesubnet_structural_explanations_bridge.csv",
+  "project_root": "/data/WJR/GeSubNet",
+  "asset_dir": "/data/WJR/gesubnet_agent/explain_assets/BRCA/GCN",
+  "candidate_edges_dir": "/data/WJR/gesubnet_agent/1_explainer/BRCA/candidate_edges",
+  "subtypes": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "edges_per_subtype": 1,
+  "prefer_step": "step3",
+  "graph_file_name": "rs_graph.pt",
+  "score_backend": "dot",
+  "num_hops": 2,
+  "fidelity_top_k": 3,
+  "num_random": 200,
+  "seed": 42,
+  "atol": 1e-05,
+  "rtol": 1e-05,
+  "edge_count": 5,
+  "failed_edge_count": 0,
+  "failed_metric_count": 0,
+  "overall_passed": true
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0.0",
+  "dataset": "BRCA",
+  "input_orientation_original": "genes_by_samples",
+  "tree_grn_input_orientation": "samples_by_genes",
+  "gene_column": "Unnamed: 0",
+  "label_column": "Subtype",
+  "original_gene_count": 146,
+  "sample_count": 638,
+  "retained_gene_count": 102,
+  "removed_zero_variance_gene_count": 44,
+  "variance_tolerance": 1e-12,
+  "subtype_counts": {
+    "0": 119,
+    "1": 54,
+    "2": 320,
+    "3": 124,
+    "4": 21
+  },
+  "sample_alignment": {
+    "sample_ids_from_expression_columns": true,
+    "labels_have_sample_ids": false,
+    "alignment_rule": "Label row order is assumed to match expression-column order because the label CSV has no sample identifier."
+  },
+  "edge_summary": {
+    "provided": true,
+    "original_edge_count": 289,
+    "retained_edge_count": 189,
+    "removed_edge_count": 100,
+    "note": "The prior-edge table is not used to build GENIE3/GRNBoost2 networks. It is retained for later comparison."
+  },
+  "dataset_pt_summary": {
+    "provided": true,
+    "loaded": true,
+    "object_type": "list",
+    "length": 638,
+    "element_type": "Data",
+    "x_shapes": {
+      "(146, 1)": 638
+    },
+    "edge_index_shapes": {
+      "(2, 2)": 320,
+      "(2, 6)": 54,
+      "(2, 8)": 124,
+      "(2, 7)": 119,
+      "(2, 9)": 21
+    },
+    "label_counts": {
+      "0": 119,
+      "1": 54,
+      "2": 320,
+      "3": 124,
+      "4": 21
+    }
+  },
+  "source_files": {
+    "node_csv": {
+      "path": "/data/WJR/GeSubNet/data/BRCA/BRCA_node.csv",
+      "sha256": "4e17775969f46efae5301cdee91966778f74beb3a15f49e94420958e42982643"
+    },
+    "label_csv": {
+      "path": "/data/WJR/GeSubNet/data/BRCA/BRCA-label_num.csv",
+      "sha256": "524460cb173cd4b70abdd426bd6743044919a111dc65d90284480dae1538defa"
+    },
+    "edge_csv": {
+      "path": "/data/WJR/GeSubNet/data/BRCA/BRCA_edges.csv",
+      "sha256": "6959aaca72911c8bd14b848f0ac77cc6d326243c2bb1e9c2f6362cd8b0211d5a"
+    },
+    "dataset_pt": {
+      "path": "/data/WJR/GeSubNet/data/BRCA/dataset.pt",
+      "sha256": "542b5e0942c565bb89a081900bfb03dff38bec28be516aee4067b7c86fc3bf24"
+    }
+  },
+  "tree_grn_usage": {
+    "expression_file": "BRCA_expression_102_sample_by_gene.csv",
+    "label_file": "BRCA_sample_labels.csv",
+    "regulator_mode_initial": "all_102_genes",
+    "prior_edges_used_for_training": false
+  }
+}

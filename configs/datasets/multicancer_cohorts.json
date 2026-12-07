@@ -1,0 +1,61 @@
+{
+  "protocol_id": "MULTICANCER_CANONICAL_FREEZE_AND_METHOD_PREFLIGHT_V1_0",
+  "project_root": "/data/WJR/gesubnet_agent/1_audit_framework_v2",
+  "canonical_root": "/data/WJR/gesubnet_agent/1_audit_framework_v2/network_inputs",
+  "small_subtype_threshold": 30,
+  "datasets": [
+    {
+      "dataset_id": "GBM",
+      "node_file": "/data/WJR/GeSubNet/data/GBM/GBM_node.csv",
+      "label_file": "/data/WJR/GeSubNet/data/GBM/GBM-label_num.csv",
+      "prior_edge_file": "/data/WJR/GeSubNet/data/GBM/GBM_edges.csv",
+      "expected_node_sha256": "3cc31b6b5eb7f2a15218d697b4343bbcb22e998e71acc15c25c3d545e1b057b2",
+      "expected_label_sha256": "37cb640abf120d32d986b209e2b1c31d1d7612479143bc660263799779d81243",
+      "expected_prior_edge_sha256": "4276c0324378d53d42376b16f19724b66d17d7c1047251a585dade924a06eb3b",
+      "expected_gene_count": 102,
+      "expected_sample_count": 416,
+      "expected_subtype_count": 5
+    },
+    {
+      "dataset_id": "LGG",
+      "node_file": "/data/WJR/GeSubNet/data/LGG/LGG_node.csv",
+      "label_file": "/data/WJR/GeSubNet/data/LGG/LGG-label_num.csv",
+      "prior_edge_file": "/data/WJR/GeSubNet/data/LGG/LGG_edges.csv",
+      "expected_node_sha256": "4c5df1b3621bed31c9b26a322c82de4da5e72bf53c8589d8451a08c6b1ac2859",
+      "expected_label_sha256": "dc5a7007c6bcb238ade2137a438c5088753d1120360da9935db34f7e5d6c1547",
+      "expected_prior_edge_sha256": "feb429d730020cf292e76f45404a64df36fcda461cea03d89ff0ac3e73036069",
+      "expected_gene_count": 103,
+      "expected_sample_count": 451,
+      "expected_subtype_count": 3
+    },
+    {
+      "dataset_id": "OV",
+      "node_file": "/data/WJR/GeSubNet/data/OV/OV_node.csv",
+      "label_file": "/data/WJR/GeSubNet/data/OV/OV-label_num.csv",
+      "prior_edge_file": "/data/WJR/GeSubNet/data/OV/OV_edges.csv",
+      "expected_node_sha256": "aaeebf861259f7ca3e7870de55ca13b400d050828a3cd010291c78d3dea63eb2",
+      "expected_label_sha256": "83274b219e5dd63ae0a056840d2e18743d9d0f355e3d24766fc6dd0ca21cd9b5",
+      "expected_prior_edge_sha256": "5dd3653a96daa9732cbd0547e9803adf4b1f6b10e3089fed3100d2bf48198848",
+      "expected_gene_count": 109,
+      "expected_sample_count": 291,
+      "expected_subtype_count": 4
+    }
+  ],
+  "grnformer": {
+    "repo": "/data/WJR/gesubnet_agent/external/GRNformer",
+    "checkpoint": "/data/WJR/gesubnet_agent/external/GRNformer/Trainings/GRNFormer_epoch=26_valid_loss=0.645546.ckpt",
+    "checkpoint_expected_sha256": "bc4478660f906df1e23fac6572df579daf54b207427cd3b7d8b2539cb563f359",
+    "tf_file": "/data/WJR/gesubnet_agent/external/GRNformer/reference/human-tfs.csv",
+    "tf_file_expected_sha256": "8f7d29d0cd4ee3c365cca33a9e52d0fd48431e70e5d64be2ee3971954936b03",
+    "native_candidate_target_n": 300
+  },
+  "giraffe": {
+    "meme_file": "/data/WJR/gesubnet_agent/external/giraffe_external_assets/figr_cisbp_hg38/human_pfms_v4_meme.txt",
+    "tss_file": "/data/WJR/gesubnet_agent/external/giraffe_external_assets/figr_cisbp_hg38/hg38TSSRanges.txt",
+    "cisbp_rds": "/data/WJR/gesubnet_agent/external/giraffe_external_assets/cisBP_human_pfms_2021.rds",
+    "string_physical_links": "/data/WJR/gesubnet_agent/1_native_gen_network_explainer/04_biological_validation/external_databases/raw/9606.protein.physical.links.v12.0.txt.gz",
+    "string_protein_info": "/data/WJR/gesubnet_agent/1_native_gen_network_explainer/04_biological_validation/external_databases/raw/9606.protein.info.v12.0.txt.gz",
+    "generic_string_preflight_min_score": 400,
+    "native_candidate_target_n": 300
+  }
+}

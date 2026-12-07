@@ -1,0 +1,144 @@
+{
+  "protocol_version": "SGT-V1.1-FULL-FROZEN",
+  "supersedes": "SGT-V1.0-FROZEN",
+  "experiment_name": "DREAM4_Size100_Multifactorial_Full_Framework_Ground_Truth",
+  "root": "/data/WJR/gesubnet_agent/1_audit_framework_v2",
+  "benchmark_root": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth",
+  "benchmark_source": {
+    "name": "DREAM4 In Silico Size100 Multifactorial",
+    "network_instances": 5,
+    "node_count": 100,
+    "expression_type": "steady_state_multifactorial",
+    "interpretation": "five synthetic subtype-like conditions with complete directed gold standards",
+    "do_not_claim_shared_BRCA_biology": true
+  },
+  "truth": {
+    "primary_view": "undirected_direct_edge_skeleton",
+    "secondary_view": "directed_regulatory_edge",
+    "negative_types": [
+      "inactive_subtype_edge",
+      "two_hop_nonedge",
+      "never_true_nonedge"
+    ],
+    "truth_is_frozen_before_method_execution": true,
+    "truth_files_are_evaluation_private": true
+  },
+  "external_evidence": {
+    "mode": "synthetic_controlled_full_framework",
+    "primary_condition": "standard",
+    "conditions": {
+      "standard": {
+        "physical_support_probability": {
+          "direct_true": 0.7,
+          "two_hop_nonedge": 0.05,
+          "inactive_subtype_edge": 0.02,
+          "never_true_nonedge": 0.005
+        },
+        "physical_qualified_score_threshold": 0.7,
+        "pathway_member_missing_rate": 0.15,
+        "pathway_false_member_rate": 0.05,
+        "pathway_count_per_subtype": 10,
+        "pathway_max_size": 25
+      },
+      "sparse": {
+        "physical_support_probability": {
+          "direct_true": 0.4,
+          "two_hop_nonedge": 0.02,
+          "inactive_subtype_edge": 0.01,
+          "never_true_nonedge": 0.002
+        },
+        "physical_qualified_score_threshold": 0.75,
+        "pathway_member_missing_rate": 0.35,
+        "pathway_false_member_rate": 0.03,
+        "pathway_count_per_subtype": 8,
+        "pathway_max_size": 20
+      },
+      "noisy": {
+        "physical_support_probability": {
+          "direct_true": 0.6,
+          "two_hop_nonedge": 0.12,
+          "inactive_subtype_edge": 0.08,
+          "never_true_nonedge": 0.02
+        },
+        "physical_qualified_score_threshold": 0.65,
+        "pathway_member_missing_rate": 0.2,
+        "pathway_false_member_rate": 0.15,
+        "pathway_count_per_subtype": 12,
+        "pathway_max_size": 30
+      }
+    },
+    "generation_seed": 20262811,
+    "same_evidence_for_all_methods": true,
+    "generated_before_candidate_networks": true,
+    "external_evidence_cannot_override_native_or_contextual_insufficiency": true
+  },
+  "methods": [
+    "pearson",
+    "spearman",
+    "wgcna",
+    "genie3",
+    "grnboost2",
+    "gesubnet"
+  ],
+  "architecture": {
+    "reuse_method_adapters": true,
+    "reuse_native_audit_core": true,
+    "reuse_cross_method_integration": true,
+    "reuse_context_audit": true,
+    "reuse_external_validation_interface": true,
+    "reuse_final_A_to_F_policy": true,
+    "retrain_gesubnet_on_synthetic_data": true,
+    "do_not_reuse_BRCA_gesubnet_weights": true,
+    "agent_not_used_for_decision_or_truth": true
+  },
+  "audit_seeds": [
+    20260811,
+    20260812,
+    20260813,
+    20260814,
+    20260815
+  ],
+  "candidate_policy": {
+    "method_specific_candidate_sets": true,
+    "candidate_generation_recall_reported_separately": true,
+    "candidate_conditioned_audit_evaluation": true,
+    "top_k": {
+      "pearson": 300,
+      "spearman": 300,
+      "wgcna": 300,
+      "genie3": 300,
+      "grnboost2": 300,
+      "gesubnet": 30
+    }
+  },
+  "evaluation": {
+    "primary_outputs": [
+      "primary_evidence_precision",
+      "nontruth_primary_promotion_rate",
+      "truth_retention_in_supported_evidence",
+      "truth_enrichment_by_final_evidence_stratum"
+    ],
+    "ranking_metrics": [
+      "AUPRC",
+      "AUROC",
+      "Precision@30",
+      "Precision@100"
+    ],
+    "stage_analysis": [
+      "raw",
+      "native",
+      "integrated",
+      "context",
+      "external",
+      "final"
+    ],
+    "report_mean_sd_across_audit_seeds": true,
+    "report_pooled_counts": true
+  },
+  "frozen_rules": {
+    "do_not_tune_audit_thresholds_on_synthetic_results": true,
+    "do_not_tune_external_evidence_rates_after_results": true,
+    "do_not_expose_truth_to_methods_or_audit_modules": true,
+    "absence_of_external_support_is_not_negative_evidence": true
+  }
+}

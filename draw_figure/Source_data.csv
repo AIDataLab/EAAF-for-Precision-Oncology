@@ -1,0 +1,9 @@
+method,original_label,precision_mean_pct,precision_sd_pct,enrichment_mean_fold,enrichment_sd_fold,retention_mean_pct,retention_sd_pct,nontruth_mean_pct,nontruth_sd_pct
+Random,Random,4.01,0.06,0.99,0.01,5.29,0.09,5.32,0.06
+Raw ranking,Raw-ranking,4.47,0.42,1.11,0.10,5.89,0.52,5.30,0.07
+Method Consensus,Method Consensus[1],5.15,0.30,1.28,0.08,6.79,0.41,5.26,0.07
+DREAM5 Average Rank,DREAM5 Average Rank[2],5.73,0.16,1.42,0.05,7.56,0.32,5.23,0.05
+Seidr IRP,Seidr IRP[3],5.64,0.29,1.40,0.06,7.42,0.28,5.23,0.07
+COFFEE Borda,COFFEE Borda[4],4.86,0.06,1.20,0.01,6.40,0.08,5.28,0.06
+Supervised Arbitration,Supervised Arbitration[5],3.50,0.51,0.87,0.13,4.61,0.70,5.35,0.06
+EAAF,Full Audit,38.58,0.46,9.55,0.12,50.84,1.04,3.41,0.04

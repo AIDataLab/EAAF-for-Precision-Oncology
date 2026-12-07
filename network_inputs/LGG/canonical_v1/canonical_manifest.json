@@ -1,0 +1,48 @@
+{
+  "dataset": "LGG",
+  "created_utc": "2026-09-29T01:50:03.949917+00:00",
+  "source_hashes_verified": true,
+  "source_files": {
+    "node": "/data/WJR/GeSubNet/data/LGG/LGG_node.csv",
+    "label": "/data/WJR/GeSubNet/data/LGG/LGG-label_num.csv",
+    "prior_edge": "/data/WJR/GeSubNet/data/LGG/LGG_edges.csv"
+  },
+  "source_sha256": {
+    "node": "4c5df1b3621bed31c9b26a322c82de4da5e72bf53c8589d8451a08c6b1ac2859",
+    "label": "dc5a7007c6bcb238ade2137a438c5088753d1120360da9935db34f7e5d6c1547",
+    "prior": "feb429d730020cf292e76f45404a64df36fcda461cea03d89ff0ac3e73036069"
+  },
+  "label_source_column": "subtype",
+  "gene_count": 103,
+  "sample_count": 451,
+  "subtype_ids": [
+    0,
+    1,
+    2
+  ],
+  "subtype_counts": {
+    "0": 151,
+    "1": 213,
+    "2": 87
+  },
+  "canonical_outputs": {
+    "expression": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/network_inputs/LGG/canonical_v1/LGG_expression_sample_by_gene.csv",
+      "sha256": "016294bca18c90a88c8bad577c2e78a10abf712570eb482a21a69c24dd272e3b"
+    },
+    "labels": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/network_inputs/LGG/canonical_v1/LGG_sample_labels.csv",
+      "sha256": "71686425aef04e6d2513952b928bb3573fd4d276f3a62ca0eadc7fcc265dd00f"
+    },
+    "genes": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/network_inputs/LGG/canonical_v1/LGG_gene_universe.txt",
+      "sha256": "dc34fa20c4a55e2dceb2b706d1a1c352defd8148e4393c3ad11d3d92f45c5c7e"
+    },
+    "mapped_prior": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/network_inputs/LGG/canonical_v1/LGG_gesubnet_prior_edges_mapped.csv",
+      "sha256": "65b2ae8bdcf3d4d5ea12be85ce3a44211dc7bc04fb76c80b42a88e883592331d"
+    }
+  },
+  "brca_rows_reused": false,
+  "brca_gene_universe_forced": false
+}
