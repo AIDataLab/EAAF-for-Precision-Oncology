@@ -1,3 +1,5 @@
+The experimental results and source data have been deposited in Zenodo (reserved DOI: 10.5281/zenodo.24934094) and are available via a private access link.
+
 # EAAF Research Reproduction
 
 EAAF audits candidate edges in subtype-specific gene networks. It selects candidates using each model's native ranking, tests their stability under model-appropriate perturbations, evaluates graph context, and checks external biological knowledge. An integration stage combines the evidence into edge tiers and recommendations for downstream analysis.
