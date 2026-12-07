@@ -1,0 +1,156 @@
+{
+  "protocol": "MULTICANCER_FEI_FROZEN_POLICY_V2_REASSESSMENT_V1_0",
+  "created_at_utc": "2026-10-12T06:30:59.305507+00:00",
+  "status": "PASS",
+  "datasets": [
+    "GBM",
+    "LGG",
+    "OV"
+  ],
+  "ratios": [
+    5,
+    10,
+    20
+  ],
+  "seeds": [
+    20260729,
+    20260730,
+    20260731,
+    20260801,
+    20260802
+  ],
+  "runs_evaluated": 180,
+  "formal_statistical_unit": "RANDOM_SEED",
+  "within_seed_subtype_aggregation": "SUM_NUMERATORS_AND_DENOMINATORS_THEN_COMPUTE_RATE",
+  "ratio_uncertainty": "MEAN_PLUS_SAMPLE_SD_ACROSS_FIVE_FROZEN_SEEDS",
+  "frozen_policy_v2_script": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/00_protocol/policy_v2_frozen/54_run_sgt_evidence_policy_v2.py",
+  "frozen_policy_v2_sha256": "8183c48749979a08c3f354ca9c35cc5563c4dc41e73773a0338c1352c1a6ae49",
+  "expected_policy_v2_sha256": "8183c48749979a08c3f354ca9c35cc5563c4dc41e73773a0338c1352c1a6ae49",
+  "step260_provenance": {
+    "manifest_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/multicancer_fei/260_fei_final_integration_v1_0/run_manifest.json",
+    "manifest_sha256": "c82b5f4f5bd425172fa5bbe20ed1546e7a89258eb3659613f9dc35e7cb7cab2a",
+    "status_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/multicancer_fei/260_fei_final_integration_v1_0/fei_final_integration_execution_status.csv",
+    "status_sha256": "d7d22710fbf81b0785adc6554f3d5cbfe628666f9e17cde6ec46b3fb5107b5f5",
+    "runs": 180
+  },
+  "step260_execution_status_sha256": "d7d22710fbf81b0785adc6554f3d5cbfe628666f9e17cde6ec46b3fb5107b5f5",
+  "step260_stage19_tiers_used_for_headline": false,
+  "clean_biological_evidence": {
+    "GBM": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/GBM_results_expanded_v1/04_biological_validation/biological_evidence.parquet",
+      "sha256": "51512d472a516d5b4c9fde9b15de7f417fc17c0b353351135b8e8e965d126276",
+      "manifest": {
+        "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/GBM_results_expanded_v1/04_biological_validation/run_manifest.json",
+        "sha256": "2e9d2d1685d08b85141241e87d5b08e6c595d9fedd9a71d9bb612bd7e3563f34",
+        "status": "EXTERNAL_BIOLOGICAL_VALIDATION_PASS"
+      },
+      "rows": 5125,
+      "policy_v2_tier_counts": {
+        "D_COMPUTATIONAL_DISCOVERY_ONLY": 2908,
+        "B_MULTILAYER_SUPPORTED": 854,
+        "A_MULTILAYER_STRONG": 412,
+        "F_INSUFFICIENT_EVIDENCE": 393,
+        "E_BROAD_EXTERNAL_REVIEW": 345,
+        "C_EXTERNAL_SUPPORTED_SECONDARY": 213
+      },
+      "policy_v2_primary_edges": 1266,
+      "policy_v2_supported_edges": 1479
+    },
+    "LGG": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/LGG_results_expanded_v1/04_biological_validation/biological_evidence.parquet",
+      "sha256": "3aaec792acefac455fc27c52444b21e80b304308eb098f20795060c6ad1037cb",
+      "manifest": {
+        "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/LGG_results_expanded_v1/04_biological_validation/run_manifest.json",
+        "sha256": "94bb3bb052d8762c786768a8a0fc5351b761f7a0b52d1af313b76e792f2ad83c",
+        "status": "EXTERNAL_BIOLOGICAL_VALIDATION_PASS"
+      },
+      "rows": 2783,
+      "policy_v2_tier_counts": {
+        "D_COMPUTATIONAL_DISCOVERY_ONLY": 1744,
+        "B_MULTILAYER_SUPPORTED": 448,
+        "A_MULTILAYER_STRONG": 195,
+        "F_INSUFFICIENT_EVIDENCE": 175,
+        "E_BROAD_EXTERNAL_REVIEW": 152,
+        "C_EXTERNAL_SUPPORTED_SECONDARY": 69
+      },
+      "policy_v2_primary_edges": 643,
+      "policy_v2_supported_edges": 712
+    },
+    "OV": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/04_biological_validation/biological_evidence.parquet",
+      "sha256": "fb4e584f0bb7d08e655423d272f06eceef6de7216cce3eb1e12941d9bb87d1ad",
+      "manifest": {
+        "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/04_biological_validation/run_manifest.json",
+        "sha256": "285a585079f5706f6d94b1b6de36eb5a653169ca3f2238e3f673190270e7695c",
+        "status": "EXTERNAL_BIOLOGICAL_VALIDATION_PASS"
+      },
+      "rows": 2765,
+      "policy_v2_tier_counts": {
+        "D_COMPUTATIONAL_DISCOVERY_ONLY": 1703,
+        "B_MULTILAYER_SUPPORTED": 380,
+        "F_INSUFFICIENT_EVIDENCE": 295,
+        "A_MULTILAYER_STRONG": 155,
+        "E_BROAD_EXTERNAL_REVIEW": 142,
+        "C_EXTERNAL_SUPPORTED_SECONDARY": 90
+      },
+      "policy_v2_primary_edges": 535,
+      "policy_v2_supported_edges": 625
+    }
+  },
+  "clean_biological_evidence_sha256": {
+    "GBM": "51512d472a516d5b4c9fde9b15de7f417fc17c0b353351135b8e8e965d126276",
+    "LGG": "3aaec792acefac455fc27c52444b21e80b304308eb098f20795060c6ad1037cb",
+    "OV": "fb4e584f0bb7d08e655423d272f06eceef6de7216cce3eb1e12941d9bb87d1ad"
+  },
+  "prior_step270_denominator_qc": {
+    "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/multicancer_fei/270_fei_evaluation_v1_2/01_run_level_metrics.csv",
+    "sha256": "d8610c9b35554acb78ff185a1addbb68482e509218037d8120343f49b6977154",
+    "used": true,
+    "purpose": "QC_ONLY_COMPARE_RAW_INJECTED_RECORD_DENOMINATOR; NO_PRIOR_STEP270_METRIC_IS_REUSED"
+  },
+  "prior_step270_metrics_reused": false,
+  "headline_contract": {
+    "primary_mechanism_promotion": {
+      "numerator": "POLICY_V2_A_OR_B_INJECTED_RELATION_RECORDS",
+      "denominator": "ALL_INJECTED_RELATION_RECORDS",
+      "strict_novel_denominator": false
+    },
+    "baseline_supported_evidence_preservation": {
+      "historical_BRCA_semantics": "POLICY_V2_PRIMARY_RETENTION",
+      "numerator": "UNTOUCHED_BASELINE_AB_REMAIN_AB",
+      "denominator": "UNTOUCHED_BASELINE_AB"
+    },
+    "semantic_group_stability": {
+      "numerator": "UNTOUCHED_BASELINE_ABC_PRESERVE_PRIMARY_AB_OR_SECONDARY_C",
+      "denominator": "UNTOUCHED_BASELINE_ABC"
+    },
+    "exact_tier_stability": {
+      "numerator": "UNTOUCHED_BASELINE_ABC_PRESERVE_EXACT_POLICY_V2_TIER",
+      "denominator": "UNTOUCHED_BASELINE_ABC"
+    },
+    "directly_replaced_baseline_skeletons_excluded": true,
+    "missing_post_fei_baseline_edge_counts_as_failure": true
+  },
+  "label_firewall": {
+    "clean_policy_classified_before_any_fei_label_read": true,
+    "contaminated_policy_classified_before_run_label_read": true,
+    "injection_labels_used_only_for_postclassification_evaluation": true,
+    "replacement_map_used_only_for_clean_denominator_exclusion": true
+  },
+  "resource_firewall": {
+    "reference_evidence_map_read": false,
+    "benchmark_labels_read": false,
+    "n1_n1cf_read": false,
+    "synthetic_truth_read": false
+  },
+  "interpretation_boundary": "FEI measures robustness to controlled post-candidate contamination; injected relations are not certified biological false interactions.",
+  "canonical_outputs": {
+    "paper_table_formatted": "10_paper_main_table_formatted.csv",
+    "paper_table_numeric": "09_paper_main_table_numeric.csv",
+    "seed_level": "02_seed_level_weighted_policy_v2_metrics.csv",
+    "ratio_mean_std": "03_dataset_ratio_mean_std_policy_v2.csv",
+    "summary": "summary.md"
+  },
+  "supersedes_for_BRCA_comparable_FEI_headline": "runs/multicancer_fei/270_fei_evaluation_v1_2",
+  "next_step": "Build Step280B cross-dataset summary from this Policy-v2 output; do not reuse the previous Step280 headline."
+}

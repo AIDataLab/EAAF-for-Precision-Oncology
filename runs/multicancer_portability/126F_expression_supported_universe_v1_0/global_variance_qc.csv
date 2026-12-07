@@ -1,0 +1,4 @@
+dataset,canonical_gene_count,global_constant_gene_count,analysis_gene_count,subtype_zero_variance_union_count,all_subtype_constant_gene_count,global_variable_subtype_constant_gene_count,fixed_dataset_level_universe_sufficient,formal_policy,giraffe_source_tf_count_after_global_filter
+GBM,102,31,71,31,31,0,True,FIXED_DATASET_LEVEL_EXPRESSION_SUPPORTED_UNIVERSE,20
+LGG,103,37,66,37,37,0,True,FIXED_DATASET_LEVEL_EXPRESSION_SUPPORTED_UNIVERSE,9
+OV,109,59,50,59,59,0,True,FIXED_DATASET_LEVEL_EXPRESSION_SUPPORTED_UNIVERSE,3

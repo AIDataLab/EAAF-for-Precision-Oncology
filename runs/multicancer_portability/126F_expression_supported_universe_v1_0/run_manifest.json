@@ -1,0 +1,20 @@
+{
+  "step": "126F_EXPRESSION_SUPPORTED_UNIVERSE_RESOLUTION_V1_0",
+  "created_utc": "2026-09-29T05:10:35.607506+00:00",
+  "status": "FIXED_EXPRESSION_SUPPORTED_UNIVERSES_READY",
+  "variance_threshold": 1e-12,
+  "canonical_inputs_overwritten": false,
+  "derived_analysis_inputs_created": true,
+  "all_datasets_fixed_universe_ready": true,
+  "network_construction_performed": false,
+  "native_audit_performed": false,
+  "benchmark_performed": false,
+  "fei_performed": false,
+  "gesubnet_retrained": false,
+  "giraffe_fimo_rerun": false,
+  "inputs": {
+    "canonical_registry": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/multicancer_portability/126B_canonical_freeze_method_preflight_v1_0/canonical_input_registry.csv",
+    "canonical_registry_sha256": "94ab861f61155e04f7b8d2d58f45610b198bc8c69a43dd0e20fdcc3826c669a5",
+    "step126e2_manifest_sha256": "892cb8ec24563d2db730426eb5dccdb24331c68731b1bc41f158470657419526"
+  }
+}

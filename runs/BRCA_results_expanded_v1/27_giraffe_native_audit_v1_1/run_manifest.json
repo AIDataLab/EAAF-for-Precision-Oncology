@@ -1,0 +1,168 @@
+{
+  "protocol_id": "BRCA_GIRAFFE_NATIVE_AUDIT_V1_1",
+  "created_at_utc": "2026-09-17T05:37:01.456679+00:00",
+  "method": "giraffe",
+  "method_family": "biologically_informed_matrix_factorization",
+  "reference_blind": true,
+  "reference_evidence_map_read": false,
+  "information_condition": "target_expression_plus_cisbp_motif_plus_string_physical_ppi",
+  "independent_evidence_eligibility": "CONDITIONAL_EXTERNAL_PRIOR",
+  "graph_context_family_vote_eligibility": "NOT_ELIGIBLE_AS_INDEPENDENT_CF",
+  "formal_fit_parameters": {
+    "max_iter": 2000,
+    "min_iter": 200,
+    "lr": 1e-05,
+    "l1": 0.0,
+    "lam": null,
+    "balance_fn": null,
+    "save_computation": false
+  },
+  "implementation_revision": {
+    "revision": "V1_1",
+    "reason": "Schema-only bugfix: Step103 writes gene_low/gene_high while Step104 v1.0 expected gene_a/gene_b. Scientific thresholds, rebuild design, frozen inputs, and candidate rankings are unchanged."
+  },
+  "native_audit": {
+    "top_k": 300,
+    "bootstrap_repeats": 30,
+    "delete_repeats": 20,
+    "delete_fraction": 0.2,
+    "min_success_rate": 0.8,
+    "small_subtype_threshold": 30,
+    "thresholds": {
+      "high": {
+        "bootstrap_support": 0.7,
+        "sample_deletion_support": 0.8,
+        "sign_consistency": 0.7,
+        "direction_consistency": 0.7
+      },
+      "intermediate": {
+        "bootstrap_support": 0.5,
+        "sample_deletion_support": 0.6,
+        "sign_consistency": 0.5,
+        "direction_consistency": 0.5
+      }
+    },
+    "important_semantics": {
+      "bootstrap_support": "fraction of successful bootstrap rebuilds retaining base skeleton in Top-K",
+      "sample_deletion_support": "fraction of successful 20%-deletion rebuilds retaining base skeleton in Top-K",
+      "direction_consistency": "fraction of successful rebuilds with same representative directed edge",
+      "sign_consistency": "fraction of successful rebuilds with same model-native R sign",
+      "necessity_not_used": "per-edge motif deletion would primarily quantify external-prior dependence, so it is not silently relabeled as biological/data necessity"
+    }
+  },
+  "subtype_qc": [
+    {
+      "subtype": 0,
+      "n_samples": 119,
+      "small_subtype": false,
+      "bootstrap_success_rate": 1.0,
+      "deletion_success_rate": 1.0,
+      "subtype_audit_usable": true,
+      "HIGH_NATIVE_RELIABILITY": 298,
+      "INTERMEDIATE_NATIVE_RELIABILITY": 2,
+      "LOW_NATIVE_RELIABILITY": 0,
+      "INSUFFICIENT_EVIDENCE": 0,
+      "AUDIT_FAILED": 0,
+      "direct_motif_prior_fraction": 1.0
+    },
+    {
+      "subtype": 1,
+      "n_samples": 54,
+      "small_subtype": false,
+      "bootstrap_success_rate": 1.0,
+      "deletion_success_rate": 1.0,
+      "subtype_audit_usable": true,
+      "HIGH_NATIVE_RELIABILITY": 298,
+      "INTERMEDIATE_NATIVE_RELIABILITY": 0,
+      "LOW_NATIVE_RELIABILITY": 2,
+      "INSUFFICIENT_EVIDENCE": 0,
+      "AUDIT_FAILED": 0,
+      "direct_motif_prior_fraction": 1.0
+    },
+    {
+      "subtype": 2,
+      "n_samples": 320,
+      "small_subtype": false,
+      "bootstrap_success_rate": 1.0,
+      "deletion_success_rate": 1.0,
+      "subtype_audit_usable": true,
+      "HIGH_NATIVE_RELIABILITY": 299,
+      "INTERMEDIATE_NATIVE_RELIABILITY": 0,
+      "LOW_NATIVE_RELIABILITY": 1,
+      "INSUFFICIENT_EVIDENCE": 0,
+      "AUDIT_FAILED": 0,
+      "direct_motif_prior_fraction": 1.0
+    },
+    {
+      "subtype": 3,
+      "n_samples": 124,
+      "small_subtype": false,
+      "bootstrap_success_rate": 1.0,
+      "deletion_success_rate": 1.0,
+      "subtype_audit_usable": true,
+      "HIGH_NATIVE_RELIABILITY": 298,
+      "INTERMEDIATE_NATIVE_RELIABILITY": 0,
+      "LOW_NATIVE_RELIABILITY": 2,
+      "INSUFFICIENT_EVIDENCE": 0,
+      "AUDIT_FAILED": 0,
+      "direct_motif_prior_fraction": 1.0
+    },
+    {
+      "subtype": 4,
+      "n_samples": 21,
+      "small_subtype": true,
+      "bootstrap_success_rate": 1.0,
+      "deletion_success_rate": 1.0,
+      "subtype_audit_usable": true,
+      "HIGH_NATIVE_RELIABILITY": 298,
+      "INTERMEDIATE_NATIVE_RELIABILITY": 1,
+      "LOW_NATIVE_RELIABILITY": 1,
+      "INSUFFICIENT_EVIDENCE": 0,
+      "AUDIT_FAILED": 0,
+      "direct_motif_prior_fraction": 1.0
+    }
+  ],
+  "status_counts": {
+    "HIGH_NATIVE_RELIABILITY": 1491,
+    "LOW_NATIVE_RELIABILITY": 6,
+    "INTERMEDIATE_NATIVE_RELIABILITY": 3
+  },
+  "runtime_sec": 71.42675609979779,
+  "inputs": {
+    "expression": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/network_inputs/BRCA/tree_grn/BRCA_expression_102_sample_by_gene.csv",
+      "sha256": "1c79591d3f200293df82cf26b04f7f29c5ab1da4af4b2c62389fa1b253ddb0cc"
+    },
+    "labels": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/network_inputs/BRCA/tree_grn/BRCA_sample_labels.csv",
+      "sha256": "cf4528aebecb45a5a060a5f3e78a51fe1ab036bfdb6f7fc74749634bfcba0f82"
+    },
+    "motif_prior": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results_expanded_v1/24b_giraffe_prior_firewall_gate_v1_3/giraffe_brca102_motif_prior.csv",
+      "sha256": "f54546be755bea932ba21618f34b9e7259ec48149d03ecf86a1bef524213bb9a"
+    },
+    "ppi_prior": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results_expanded_v1/24b_giraffe_prior_firewall_gate_v1_3/giraffe_brca102_ppi_prior.csv",
+      "sha256": "fcb5d68b7aa18158edae729e3720fae21fb18851c0b9d182380ab728ac88465a"
+    },
+    "formal_fullfit_report": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results_expanded_v1/26_giraffe_formal_fullfit_v1_0/giraffe_formal_fullfit_report_v1_0.json",
+      "sha256": "d02b6d4c6d7ef9cddf4fabad15a48115477821f48c5250a6a22a61db4cd4c728"
+    }
+  },
+  "software": {
+    "python": "3.11.6 | packaged by conda-forge | (main, Oct  3 2023, 10:40:35) [GCC 12.3.0]",
+    "platform": "Linux-5.15.0-185-generic-x86_64-with-glibc2.35",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "torch": "2.10.0+cu126",
+    "netzoopy": "0.11.0",
+    "plotly": "7.1.0",
+    "setuptools": "80.9.0"
+  },
+  "outputs": {
+    "summary": "summary.md",
+    "audited_edges": "audited_edges.parquet",
+    "run_manifest": "run_manifest.json"
+  }
+}

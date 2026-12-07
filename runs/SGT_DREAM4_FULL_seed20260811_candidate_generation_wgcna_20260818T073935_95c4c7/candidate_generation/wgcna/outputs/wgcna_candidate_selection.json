@@ -1,0 +1,122 @@
+{
+  "run_id": "SGT_DREAM4_FULL_seed20260811_candidate_generation_wgcna_20260818T073935_95c4c7",
+  "dataset": "SGT_DREAM4_FULL_seed20260811",
+  "frozen_power": 4,
+  "network_type": "signed",
+  "subtypes": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "config": {
+    "top_k_per_subtype": 300,
+    "min_edges_per_module": 20,
+    "module_tom_quantile": 0.75,
+    "preview_rows": 200,
+    "implementation_version": "wgcna-candidate-generator-1.0.0"
+  },
+  "subtype_metadata": {
+    "0": {
+      "dataset": "SGT_DREAM4_FULL_seed20260811",
+      "subtype": 0,
+      "selected_power": 4,
+      "network_type": "signed",
+      "n_asset_genes": 100,
+      "positive_module_count": 1,
+      "possible_within_module_edges": 1326,
+      "selected_candidate_edges": 300,
+      "selection_policy": {
+        "primary_edge_measure": "TOM",
+        "cross_module_edges_included": false,
+        "module_minimum_representation": 20,
+        "module_tom_quantile": 0.75,
+        "global_cap": 300,
+        "fill_rule": "preselect module minima, then fill globally by TOM from module-quantile-eligible edges; relax quantile only if needed to reach the requested cap"
+      }
+    },
+    "1": {
+      "dataset": "SGT_DREAM4_FULL_seed20260811",
+      "subtype": 1,
+      "selected_power": 4,
+      "network_type": "signed",
+      "n_asset_genes": 100,
+      "positive_module_count": 4,
+      "possible_within_module_edges": 1149,
+      "selected_candidate_edges": 300,
+      "selection_policy": {
+        "primary_edge_measure": "TOM",
+        "cross_module_edges_included": false,
+        "module_minimum_representation": 20,
+        "module_tom_quantile": 0.75,
+        "global_cap": 300,
+        "fill_rule": "preselect module minima, then fill globally by TOM from module-quantile-eligible edges; relax quantile only if needed to reach the requested cap"
+      }
+    },
+    "2": {
+      "dataset": "SGT_DREAM4_FULL_seed20260811",
+      "subtype": 2,
+      "selected_power": 4,
+      "network_type": "signed",
+      "n_asset_genes": 100,
+      "positive_module_count": 3,
+      "possible_within_module_edges": 1689,
+      "selected_candidate_edges": 300,
+      "selection_policy": {
+        "primary_edge_measure": "TOM",
+        "cross_module_edges_included": false,
+        "module_minimum_representation": 20,
+        "module_tom_quantile": 0.75,
+        "global_cap": 300,
+        "fill_rule": "preselect module minima, then fill globally by TOM from module-quantile-eligible edges; relax quantile only if needed to reach the requested cap"
+      }
+    },
+    "3": {
+      "dataset": "SGT_DREAM4_FULL_seed20260811",
+      "subtype": 3,
+      "selected_power": 4,
+      "network_type": "signed",
+      "n_asset_genes": 100,
+      "positive_module_count": 5,
+      "possible_within_module_edges": 1032,
+      "selected_candidate_edges": 300,
+      "selection_policy": {
+        "primary_edge_measure": "TOM",
+        "cross_module_edges_included": false,
+        "module_minimum_representation": 20,
+        "module_tom_quantile": 0.75,
+        "global_cap": 300,
+        "fill_rule": "preselect module minima, then fill globally by TOM from module-quantile-eligible edges; relax quantile only if needed to reach the requested cap"
+      }
+    },
+    "4": {
+      "dataset": "SGT_DREAM4_FULL_seed20260811",
+      "subtype": 4,
+      "selected_power": 4,
+      "network_type": "signed",
+      "n_asset_genes": 100,
+      "positive_module_count": 2,
+      "possible_within_module_edges": 2450,
+      "selected_candidate_edges": 300,
+      "selection_policy": {
+        "primary_edge_measure": "TOM",
+        "cross_module_edges_included": false,
+        "module_minimum_representation": 20,
+        "module_tom_quantile": 0.75,
+        "global_cap": 300,
+        "fill_rule": "preselect module minima, then fill globally by TOM from module-quantile-eligible edges; relax quantile only if needed to reach the requested cap"
+      }
+    }
+  },
+  "candidate_edge_count": 1500,
+  "candidate_count_by_subtype": {
+    "0": 300,
+    "1": 300,
+    "2": 300,
+    "3": 300,
+    "4": 300
+  },
+  "reliability_status_assigned": false,
+  "next_stage": "R3C_WGCNA_NATIVE_AUDIT"
+}

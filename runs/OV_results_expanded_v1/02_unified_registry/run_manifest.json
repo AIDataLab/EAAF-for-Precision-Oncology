@@ -1,0 +1,125 @@
+{
+  "step": "140_UNIFIED_NATIVE_REGISTRY_V1_0",
+  "created_utc": "2026-09-30T01:35:45.012623+00:00",
+  "status": "UNIFIED_NATIVE_REGISTRY_PASS",
+  "dataset": "OV",
+  "analysis_universe": "expression_supported_v1",
+  "gene_count": 50,
+  "subtypes": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "methods_in_inventory": [
+    "pearson",
+    "spearman",
+    "wgcna",
+    "genie3",
+    "grnboost2",
+    "gesubnet",
+    "dagma",
+    "grnformer",
+    "regdiffusion",
+    "giraffe"
+  ],
+  "available_method_count": 9,
+  "unified_edge_count": 6945,
+  "step130_manifest": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/01_native_audit/_10method_qc/run_manifest.json",
+  "step130_manifest_sha256": "be41752a011f46c6a058e9d470cfe94d057d394b6dc2c87b8e4a5f696c074928",
+  "source_method_records": [
+    {
+      "method": "pearson",
+      "availability_status": "AVAILABLE_PASS",
+      "edge_count": 1200,
+      "edges_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/01_native_audit/pearson/audited_edges.parquet",
+      "edges_sha256": "d82d9e12fbe32c97d891cc47db239f22e9c2a8dd6f0c149d31dae2a8e6629bf8",
+      "manifest_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/01_native_audit/pearson/run_manifest.json",
+      "manifest_sha256": "56be1d4a93af67e015b2bcb26ab128181e0138fa119b0b288c1ef4eee8e9c9f6"
+    },
+    {
+      "method": "spearman",
+      "availability_status": "AVAILABLE_PASS",
+      "edge_count": 1200,
+      "edges_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/01_native_audit/spearman/audited_edges.parquet",
+      "edges_sha256": "6a5ed74884a81f5c4e67b55a825c92787ff3539a1e138015ca81244c6f21c10f",
+      "manifest_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/01_native_audit/spearman/run_manifest.json",
+      "manifest_sha256": "055588b851e71752482b1407db0067deca54ac31639b6aab6cc702ac6b4dd01b"
+    },
+    {
+      "method": "genie3",
+      "availability_status": "AVAILABLE_PASS",
+      "edge_count": 600,
+      "edges_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/01_native_audit/genie3/audited_edges.parquet",
+      "edges_sha256": "6c4a0afb9a335decdfebc4bdfa0d3aa1d3ed7feb3d907bcdb5bc33df71a5cea6",
+      "manifest_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/01_native_audit/genie3/run_manifest.json",
+      "manifest_sha256": "b20137b3806f993511de1ad038cd492ee8584572d71046db50483f866dc36865"
+    },
+    {
+      "method": "grnboost2",
+      "availability_status": "AVAILABLE_PASS",
+      "edge_count": 600,
+      "edges_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/01_native_audit/grnboost2/audited_edges.parquet",
+      "edges_sha256": "e19cf535dce647ce286b0961aa15133f4b42cdeaff21378711cb49d5f2f37993",
+      "manifest_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/01_native_audit/grnboost2/run_manifest.json",
+      "manifest_sha256": "5d4ba1d8b12de48b19209d05574bd562a3eba78010042c5bda017a7b67957ece"
+    },
+    {
+      "method": "gesubnet",
+      "availability_status": "AVAILABLE_CAPACITY_LIMITED",
+      "edge_count": 80,
+      "edges_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/01_native_audit/gesubnet/audited_edges.parquet",
+      "edges_sha256": "ab18087b87ce33dc6ec242604a9c09692e2f5683263a22b8c44d2d5563806023",
+      "manifest_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/01_native_audit/gesubnet/run_manifest.json",
+      "manifest_sha256": "aef03e36f95ea59142de1dbf6aeb2d01b8c0be798b71f5c97a84082fb168eb30"
+    },
+    {
+      "method": "dagma",
+      "availability_status": "AVAILABLE_PASS",
+      "edge_count": 182,
+      "edges_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/01_native_audit/dagma/audited_edges.parquet",
+      "edges_sha256": "09eaf622f9d97ed3540166848a9f58b1085272dc4cff6338fc00b4e9428b1464",
+      "manifest_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/01_native_audit/dagma/run_manifest.json",
+      "manifest_sha256": "2ab772b58ee22561f3577f92946c4e6449f096bcb19fda66f8cc3f101053ffdb"
+    },
+    {
+      "method": "grnformer",
+      "availability_status": "AVAILABLE_PASS",
+      "edge_count": 1307,
+      "edges_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/01_native_audit/grnformer/audited_edges.parquet",
+      "edges_sha256": "dc1b5fec74a19c7ecddd3aa53148e0eb4c0f2f86d40d62a04b2efcb3836c6da0",
+      "manifest_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/01_native_audit/grnformer/run_manifest.json",
+      "manifest_sha256": "86e7b5a8e9e61d2e0f6c06eaf79ddf0b4a99124289954d958106a5dfdf50e875"
+    },
+    {
+      "method": "regdiffusion",
+      "availability_status": "AVAILABLE_PASS",
+      "edge_count": 1200,
+      "edges_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/01_native_audit/regdiffusion/audited_edges.parquet",
+      "edges_sha256": "424ae306dab322a511eba0e6d7a3c6e9b386de40f9e936609d461648fd01cb82",
+      "manifest_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/01_native_audit/regdiffusion/run_manifest.json",
+      "manifest_sha256": "bd72516646a6484ed441ef7b8a329a776732d053173f9a9cee1f45bdf434678d"
+    },
+    {
+      "method": "giraffe",
+      "availability_status": "AVAILABLE_CAPACITY_LIMITED",
+      "edge_count": 576,
+      "edges_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/01_native_audit/giraffe/audited_edges.parquet",
+      "edges_sha256": "1a70103e22c7424d0955881bb14091cb4a8f1be95ec09542ff0e100389746fc4",
+      "manifest_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/01_native_audit/giraffe/run_manifest.json",
+      "manifest_sha256": "887d6aa7b7066425a3a9b8bdd024b0fc355096e9a7d38b985f2c85c3b47a04ba"
+    }
+  ],
+  "registry_policy": {
+    "no_common_numeric_rescaling": true,
+    "missing_method_specific_metrics_remain_nan": true,
+    "scientific_unavailability_retained_without_edges": true,
+    "capacity_limited_methods_not_padded": true,
+    "reference_map_used": false
+  },
+  "outputs": {
+    "unified_audited_edges": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/02_unified_registry/unified_audited_edges.parquet",
+    "method_availability": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/02_unified_registry/method_availability.csv",
+    "registry_summary": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/OV_results_expanded_v1/02_unified_registry/registry_summary.md"
+  }
+}
