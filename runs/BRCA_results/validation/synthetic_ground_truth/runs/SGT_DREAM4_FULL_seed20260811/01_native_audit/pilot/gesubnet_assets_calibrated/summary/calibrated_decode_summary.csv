@@ -1,0 +1,6 @@
+subtype,selected_threshold,decoded_unique_undirected_edges,candidate_top_k,candidate_path
+0,0.6,135,30,/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/01_native_audit/pilot/gesubnet_candidates_calibrated/gesubnet/subtype_0_candidate_edges_top30.csv
+1,0.6,127,30,/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/01_native_audit/pilot/gesubnet_candidates_calibrated/gesubnet/subtype_1_candidate_edges_top30.csv
+2,0.6,135,30,/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/01_native_audit/pilot/gesubnet_candidates_calibrated/gesubnet/subtype_2_candidate_edges_top30.csv
+3,0.6,57,30,/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/01_native_audit/pilot/gesubnet_candidates_calibrated/gesubnet/subtype_3_candidate_edges_top30.csv
+4,0.6,39,30,/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/01_native_audit/pilot/gesubnet_candidates_calibrated/gesubnet/subtype_4_candidate_edges_top30.csv

@@ -1,0 +1,26 @@
+{
+  "dataset": "SGT_DREAM4_FULL_seed20260811",
+  "gnn": "GCN",
+  "run_description": "GCN_SGT",
+  "decode_threshold": 0.8,
+  "num_patients": 500,
+  "num_genes_in_expression_matrix": 100,
+  "num_expression_features_or_patients": 500,
+  "feature_num_patient_vector": 100,
+  "num_subtypes": 5,
+  "label_distribution": {
+    "0": 100,
+    "1": 100,
+    "2": 100,
+    "3": 100,
+    "4": 100
+  },
+  "sgt_run_dir": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811",
+  "sgt_public_expression_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/00_data/assets/global/expression_matrix.csv",
+  "sgt_public_labels_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/00_data/assets/global/labels.npy",
+  "sgt_public_gene_names_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/00_data/assets/global/gene_names.npy",
+  "prior_edges_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/00_data/gesubnet_prior/gesubnet_prior_edges.csv",
+  "truth_accessed": false,
+  "synthetic_external_knowledge_accessed": false,
+  "input_adapter_only": true
+}

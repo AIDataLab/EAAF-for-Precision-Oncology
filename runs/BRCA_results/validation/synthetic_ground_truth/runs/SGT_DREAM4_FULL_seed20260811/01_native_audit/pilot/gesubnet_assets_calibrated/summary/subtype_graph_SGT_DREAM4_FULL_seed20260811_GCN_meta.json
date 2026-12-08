@@ -1,0 +1,27 @@
+{
+  "0": {
+    "subtype_graph_key": "subtype_0",
+    "subgraph_edge_count": 0,
+    "subgraph_num_nodes": 100
+  },
+  "1": {
+    "subtype_graph_key": "subtype_1",
+    "subgraph_edge_count": 106,
+    "subgraph_num_nodes": 100
+  },
+  "2": {
+    "subtype_graph_key": "subtype_2",
+    "subgraph_edge_count": 131,
+    "subgraph_num_nodes": 100
+  },
+  "3": {
+    "subtype_graph_key": "subtype_3",
+    "subgraph_edge_count": 12,
+    "subgraph_num_nodes": 100
+  },
+  "4": {
+    "subtype_graph_key": "subtype_4",
+    "subgraph_edge_count": 1,
+    "subgraph_num_nodes": 100
+  }
+}

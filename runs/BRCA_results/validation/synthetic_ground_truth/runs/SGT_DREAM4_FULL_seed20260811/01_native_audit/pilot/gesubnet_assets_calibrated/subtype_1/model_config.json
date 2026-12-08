@@ -1,0 +1,19 @@
+{
+  "dataset": "SGT_DREAM4_FULL_seed20260811",
+  "decode_threshold": 0.6,
+  "gnn_type": "GCN",
+  "hidden_dim": 64,
+  "input_dim": 100,
+  "log_dir": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/01_native_audit/pilot/gesubnet_training_logs/GCN_SGT/label1",
+  "num_nodes": 100,
+  "num_subtype_patients": 100,
+  "out_dim": 32,
+  "sgt_decode_calibration": {
+    "model_retraining_performed": false,
+    "selection_manifest": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/01_native_audit/pilot/gesubnet_decode_calibration/threshold_selection_manifest.json",
+    "selection_rule": "highest shared threshold with decoded unique undirected edge count >= min_candidates in every subtype",
+    "truth_accessed": false
+  },
+  "strict_transfer_decode_threshold": 0.8,
+  "subtype": 1
+}

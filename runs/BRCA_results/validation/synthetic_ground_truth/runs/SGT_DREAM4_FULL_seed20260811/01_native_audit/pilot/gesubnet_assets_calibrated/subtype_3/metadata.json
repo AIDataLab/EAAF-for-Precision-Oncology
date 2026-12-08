@@ -1,0 +1,16 @@
+{
+  "asset_dir": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/01_native_audit/pilot/gesubnet_assets/subtype_3",
+  "candidate_path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/01_native_audit/pilot/gesubnet_candidates_calibrated/gesubnet/subtype_3_candidate_edges_top30.csv",
+  "candidate_top_k": 30,
+  "dataset": "SGT_DREAM4_FULL_seed20260811",
+  "decode_threshold": 0.6,
+  "gnn": "GCN",
+  "model_retraining_performed": false,
+  "num_generated_edges": 57,
+  "num_patients": 100,
+  "strict_transfer_decode_threshold": 0.8,
+  "subtype": 3,
+  "synthetic_external_knowledge_accessed": false,
+  "test_auc": 0.7222222222222222,
+  "truth_accessed": false
+}
