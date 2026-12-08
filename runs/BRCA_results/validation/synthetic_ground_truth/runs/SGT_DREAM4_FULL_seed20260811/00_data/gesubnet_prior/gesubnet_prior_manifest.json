@@ -1,0 +1,49 @@
+{
+  "status": "COMPLETED",
+  "created_at": "2026-08-07T01:58:05",
+  "run_dir": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811",
+  "method_input": "GeSuBNet prior graph",
+  "construction": "pooled absolute Pearson; deterministic Top-K",
+  "truth_accessed": false,
+  "synthetic_external_knowledge_accessed": false,
+  "reference": {
+    "dataset": "BRCA",
+    "n_genes": 146,
+    "n_edges": 289,
+    "possible_undirected_pairs": 10585,
+    "edge_density": 0.027302786962683043
+  },
+  "sgt": {
+    "n_samples": 500,
+    "n_genes": 100,
+    "possible_undirected_pairs": 4950,
+    "target_edge_count": 135,
+    "realized_edge_density": 0.02727272727272727
+  },
+  "ranking": {
+    "primary": "abs_pearson_r descending",
+    "tie_break_1": "pearson_r descending",
+    "tie_break_2": "Gene_1 ascending",
+    "tie_break_3": "Gene_2 ascending"
+  },
+  "inputs": {
+    "expression_matrix": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/00_data/assets/global/expression_matrix.csv",
+      "sha256": "d225e61cd91367d9e8f729ad63a3d75bc190929c0e55edcce5ad922565e3fd9a"
+    },
+    "gene_names": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/00_data/assets/global/gene_names.npy",
+      "sha256": "b853e37d6f6dec75129a9284006d6615bfee2665b91fec6eb83ca0cb3152c0d9"
+    }
+  },
+  "outputs": {
+    "edge_csv": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/00_data/gesubnet_prior/gesubnet_prior_edges.csv",
+      "sha256": "17499e37aa362292e8b29a3954db46d9a08829886f6bb69cc4f78dca4e86f18a",
+      "columns": [
+        "Gene_1",
+        "Gene_2"
+      ]
+    }
+  }
+}
