@@ -1,0 +1,17 @@
+{
+  "protocol": "EXPANDED10_ROSTER_SGT_EXTERNAL_BRIDGE_V1_0",
+  "status": "PASS",
+  "validated_at_utc": "2026-09-23T11:56:34.118294+00:00",
+  "rows": 4989,
+  "counts_by_condition": {
+    "0": 1121,
+    "1": 1047,
+    "2": 938,
+    "3": 920,
+    "4": 963
+  },
+  "truth_accessed": false,
+  "policy_v2_applied": false,
+  "policy_v2_input_contract_ready": true,
+  "errors": []
+}

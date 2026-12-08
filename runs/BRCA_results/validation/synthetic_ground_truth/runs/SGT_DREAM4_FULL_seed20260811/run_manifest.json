@@ -1,0 +1,156 @@
+{
+  "status": "PREPARED",
+  "protocol_version": "SGT-V1.1-FULL-FROZEN",
+  "run_id": "SGT_DREAM4_FULL_seed20260811",
+  "run_dir": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811",
+  "dream4_dir": "/data/WJR/gesubnet_agent/1_audit_framework_v2/DREAM4_full/extracted",
+  "raw_inputs": {
+    "expression": {
+      "1": "/data/WJR/gesubnet_agent/1_audit_framework_v2/DREAM4_full/extracted/DREAM4 in-silico challenge/Size 100 multifactorial/DREAM4 training data/insilico_size100_1_multifactorial.tsv",
+      "2": "/data/WJR/gesubnet_agent/1_audit_framework_v2/DREAM4_full/extracted/DREAM4 in-silico challenge/Size 100 multifactorial/DREAM4 training data/insilico_size100_2_multifactorial.tsv",
+      "3": "/data/WJR/gesubnet_agent/1_audit_framework_v2/DREAM4_full/extracted/DREAM4 in-silico challenge/Size 100 multifactorial/DREAM4 training data/insilico_size100_3_multifactorial.tsv",
+      "4": "/data/WJR/gesubnet_agent/1_audit_framework_v2/DREAM4_full/extracted/DREAM4 in-silico challenge/Size 100 multifactorial/DREAM4 training data/insilico_size100_4_multifactorial.tsv",
+      "5": "/data/WJR/gesubnet_agent/1_audit_framework_v2/DREAM4_full/extracted/DREAM4 in-silico challenge/Size 100 multifactorial/DREAM4 training data/insilico_size100_5_multifactorial.tsv"
+    },
+    "gold": {
+      "1": "/data/WJR/gesubnet_agent/1_audit_framework_v2/DREAM4_full/extracted/DREAM4 in-silico challenge/Size 100/DREAM4 gold standards/insilico_size100_1_goldstandard.tsv",
+      "2": "/data/WJR/gesubnet_agent/1_audit_framework_v2/DREAM4_full/extracted/DREAM4 in-silico challenge/Size 100/DREAM4 gold standards/insilico_size100_2_goldstandard.tsv",
+      "3": "/data/WJR/gesubnet_agent/1_audit_framework_v2/DREAM4_full/extracted/DREAM4 in-silico challenge/Size 100/DREAM4 gold standards/insilico_size100_3_goldstandard.tsv",
+      "4": "/data/WJR/gesubnet_agent/1_audit_framework_v2/DREAM4_full/extracted/DREAM4 in-silico challenge/Size 100/DREAM4 gold standards/insilico_size100_4_goldstandard.tsv",
+      "5": "/data/WJR/gesubnet_agent/1_audit_framework_v2/DREAM4_full/extracted/DREAM4 in-silico challenge/Size 100/DREAM4 gold standards/insilico_size100_5_goldstandard.tsv"
+    },
+    "sha256": {
+      "expression_network_1": "23703270cb04f338111677e9b528f88f6529a087a33b14b55011e777bcef39de",
+      "gold_network_1": "839ed6be71f52313fc35256892a5e4e38faf7df637ee91e67757b996a3f12e1e",
+      "expression_network_2": "02ca49e489adad743e95df31c60798fc91b6f8077bb245aff98c0efd5f2c3591",
+      "gold_network_2": "5bdf23ce7c28c7f0c2316661632ea17d2c1b79295507cbf12fd4010000d2f3d9",
+      "expression_network_3": "e1318dc99453b8dac8466f1c9cbb92a5e65dfc95de7f877c9bcabb3497419fe8",
+      "gold_network_3": "2bc529512045cb4961c6856ba07855ae934aaff4bbb1c86f45aedfeef7d13fc4",
+      "expression_network_4": "629a0ee7c5e519ada4b6954123aa090ec418a4681462f346503a4b0345660a7d",
+      "gold_network_4": "84e28bec273d1c4efe3d04b9e3678eda1848fb53616de90e811acac571ed34f5",
+      "expression_network_5": "5f350c9156f02a6982d37aa8efb853d1e8ec44af92a9956349ef2517f0018c7a",
+      "gold_network_5": "667909b9fe1b3a9933fb340da4da168d71d218473f7a5ec888249c7435985535"
+    }
+  },
+  "shape": {
+    "samples": 500,
+    "genes": 100,
+    "subtypes": 5
+  },
+  "samples_per_subtype": {
+    "0": 100,
+    "1": 100,
+    "2": 100,
+    "3": 100,
+    "4": 100
+  },
+  "truth": {
+    "directed_rows": 1024,
+    "pair_universe_rows": 24750,
+    "pair_type_counts": {
+      "direct_true": 1001,
+      "inactive_subtype_edge": 3309,
+      "never_true_nonedge": 16020,
+      "two_hop_nonedge": 4420
+    }
+  },
+  "external_evidence": {
+    "condition": "standard",
+    "seed": 20262811,
+    "frozen_config": {
+      "physical_support_probability": {
+        "direct_true": 0.7,
+        "two_hop_nonedge": 0.05,
+        "inactive_subtype_edge": 0.02,
+        "never_true_nonedge": 0.005
+      },
+      "physical_qualified_score_threshold": 0.7,
+      "pathway_member_missing_rate": 0.15,
+      "pathway_false_member_rate": 0.05,
+      "pathway_count_per_subtype": 10,
+      "pathway_max_size": 25
+    },
+    "realized_rates": [
+      {
+        "pair_type": "direct_true",
+        "rows": 1001,
+        "physical_support_rate": 0.7112887112887113,
+        "physical_qualified_rate": 0.5684315684315684,
+        "pathway_support_rate": 0.6743256743256744,
+        "qualified_any_rate": 0.6743256743256744
+      },
+      {
+        "pair_type": "inactive_subtype_edge",
+        "rows": 3309,
+        "physical_support_rate": 0.020247809005741916,
+        "physical_qualified_rate": 0.0,
+        "pathway_support_rate": 0.24267150196433968,
+        "qualified_any_rate": 0.05439709882139619
+      },
+      {
+        "pair_type": "never_true_nonedge",
+        "rows": 16020,
+        "physical_support_rate": 0.0048689138576779025,
+        "physical_qualified_rate": 0.0,
+        "pathway_support_rate": 0.10087390761548065,
+        "qualified_any_rate": 0.01916354556803995
+      },
+      {
+        "pair_type": "two_hop_nonedge",
+        "rows": 4420,
+        "physical_support_rate": 0.04773755656108597,
+        "physical_qualified_rate": 0.0018099547511312218,
+        "pathway_support_rate": 0.5285067873303168,
+        "qualified_any_rate": 0.11515837104072398
+      }
+    ]
+  },
+  "outputs": {
+    "00_data/assets/global/expression_matrix.csv": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/00_data/assets/global/expression_matrix.csv",
+      "sha256": "d225e61cd91367d9e8f729ad63a3d75bc190929c0e55edcce5ad922565e3fd9a"
+    },
+    "00_data/assets/global/labels.npy": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/00_data/assets/global/labels.npy",
+      "sha256": "38fb0f4d0564d132144290394955206414857cbbd4d55d8e5d830e4880543803"
+    },
+    "00_data/assets/global/gene_names.npy": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/00_data/assets/global/gene_names.npy",
+      "sha256": "b853e37d6f6dec75129a9284006d6615bfee2665b91fec6eb83ca0cb3152c0d9"
+    },
+    "00_data/normalized/expression_sample_by_gene.csv": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/00_data/normalized/expression_sample_by_gene.csv",
+      "sha256": "1e1c446fd9ccbe8349cbc169fab31a13b65f57bba1b7915a7abb0c8eef50773d"
+    },
+    "00_data/normalized/labels.csv": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/00_data/normalized/labels.csv",
+      "sha256": "7ea0eb64a9c5d0261bf131eff0250a0383a20ee1c8b9075b0fe13da7a2924a73"
+    },
+    "90_ground_truth_private/truth_edges_by_subtype.parquet": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/90_ground_truth_private/truth_edges_by_subtype.parquet",
+      "sha256": "1166ffc877850510b63ceecf0dc0998a2fbc0f6f1bb82e0aa8b3ca98f4e24969"
+    },
+    "90_ground_truth_private/truth_pair_universe.parquet": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/90_ground_truth_private/truth_pair_universe.parquet",
+      "sha256": "dafc0a19889c011c1cc5a0f8bd02bf470368426ec62a3d18dbd23a21efe9db02"
+    },
+    "03_synthetic_external_knowledge/synthetic_pair_external_evidence.parquet": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/03_synthetic_external_knowledge/synthetic_pair_external_evidence.parquet",
+      "sha256": "0eba6f5d424438d7a611394242593ca51447f6eaf55eb7444b35964894980336"
+    },
+    "03_synthetic_external_knowledge/synthetic_pathway_membership.csv": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/03_synthetic_external_knowledge/synthetic_pathway_membership.csv",
+      "sha256": "dd9dccf99a3cc4c5ff1de9b64eb246fe26ed5a763a666e6dab0a83f373076a4d"
+    },
+    "03_synthetic_external_knowledge/synthetic_physical_links.tsv": {
+      "path": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/03_synthetic_external_knowledge/synthetic_physical_links.tsv",
+      "sha256": "abb43d5ee6533788ba804b0a7b934a3125ff66186df154b3e75f2ce1731ef6d8"
+    }
+  },
+  "leakage_boundary": {
+    "truth_available_to_methods": false,
+    "truth_available_to_native_audit": false,
+    "truth_available_to_context_audit": false,
+    "synthetic_external_evidence_available_only_to_external_stage": true
+  }
+}

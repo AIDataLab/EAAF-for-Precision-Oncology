@@ -1,0 +1,18 @@
+{
+  "protocol": "EXPANDED10_ROSTER_SGT_FROZEN_POLICY_V2_V1_0",
+  "status": "PASS",
+  "validated_at_utc": "2026-09-23T12:21:03.049200+00:00",
+  "truth_accessed": false,
+  "policy_retuned": false,
+  "policy_sha256": "8183c48749979a08c3f354ca9c35cc5563c4dc41e73773a0338c1352c1a6ae49",
+  "rows": 4989,
+  "counts_by_condition": {
+    "0": 1121,
+    "1": 1047,
+    "2": 938,
+    "3": 920,
+    "4": 963
+  },
+  "errors": [],
+  "next_stage_if_pass": "112I strict holdout evaluation; private truth first opened there for conditions 1-4."
+}

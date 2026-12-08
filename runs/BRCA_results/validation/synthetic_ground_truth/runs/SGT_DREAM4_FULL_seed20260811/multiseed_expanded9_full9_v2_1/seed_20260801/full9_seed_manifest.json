@@ -1,0 +1,23 @@
+{
+  "protocol": "EXPANDED9_SGT_FULL9_MULTI_SEED_V2_1",
+  "outer_seed": 20260801,
+  "status": "PASS",
+  "completed_at_utc": "2026-09-23T14:31:14.100344+00:00",
+  "all_nine_native_audits_executed_per_seed": true,
+  "methods": [
+    "pearson",
+    "spearman",
+    "wgcna",
+    "genie3",
+    "grnboost2",
+    "gesubnet",
+    "dagma",
+    "grnformer",
+    "regdiffusion"
+  ],
+  "base6_native_reused": false,
+  "new3_native_reused": false,
+  "private_truth_first_opened_in_truth_eval": true,
+  "all9_qc": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/multiseed_expanded9_full9_v2_1/seed_20260801/all9_native_seed_qc.csv",
+  "final_holdout_validation": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/multiseed_expanded9_full9_v2_1/seed_20260801/91_ground_truth_evaluation/policy_v2_holdout/validation.json"
+}

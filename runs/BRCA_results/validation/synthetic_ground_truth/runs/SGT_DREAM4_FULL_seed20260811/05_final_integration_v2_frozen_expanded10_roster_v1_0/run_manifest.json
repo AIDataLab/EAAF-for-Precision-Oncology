@@ -1,0 +1,37 @@
+{
+  "protocol": "EXPANDED10_ROSTER_SGT_FROZEN_POLICY_V2_V1_0",
+  "status": "PASS",
+  "created_at_utc": "2026-09-23T05:27:58.812151+00:00",
+  "truth_accessed": false,
+  "policy_reselected": false,
+  "policy_retuned": false,
+  "condition0_used_for_new_tuning": false,
+  "all_conditions_classified_before_holdout_truth": true,
+  "development_condition": 0,
+  "holdout_conditions": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "source": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/04_synthetic_external_validation_expanded10_roster_v1_0/synthetic_external_evidence_all_conditions.parquet",
+  "source_sha256": "581199b16669b0f313e51fc7772b4e03a58325da6d14a73745ae63234a1574f4",
+  "frozen_policy": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/00_protocol/policy_v2_frozen/54_run_sgt_evidence_policy_v2.py",
+  "frozen_policy_sha256": "8183c48749979a08c3f354ca9c35cc5563c4dc41e73773a0338c1352c1a6ae49",
+  "expected_policy_sha256": "8183c48749979a08c3f354ca9c35cc5563c4dc41e73773a0338c1352c1a6ae49",
+  "classifier_origin": "direct import of frozen Policy-v2 classify()",
+  "rows": 4989,
+  "counts_by_condition": {
+    "0": 1123,
+    "1": 1045,
+    "2": 936,
+    "3": 921,
+    "4": 964
+  },
+  "primary_definition": "A+B",
+  "secondary_definition": "C",
+  "supported_definition": "A+B+C",
+  "output": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/BRCA_results/validation/synthetic_ground_truth/runs/SGT_DREAM4_FULL_seed20260811/05_final_integration_v2_frozen_expanded10_roster_v1_0/final_audited_edges_v2_all_conditions.parquet",
+  "output_sha256": "5068ad6db8d4509c2f18a9cbeb37b0bd6e3e2cf3a106f1e0c2ae7f5111f3e882",
+  "next_stage_if_pass": "112I strict holdout truth evaluation on conditions 1-4 using historical Step-58 metrics."
+}
