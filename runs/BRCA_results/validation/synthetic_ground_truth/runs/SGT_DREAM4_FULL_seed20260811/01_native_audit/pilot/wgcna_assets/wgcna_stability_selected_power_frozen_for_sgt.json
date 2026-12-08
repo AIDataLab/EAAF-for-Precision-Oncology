@@ -1,0 +1,106 @@
+{
+  "selected_power": 4,
+  "selection_status": "FROZEN_FOR_SGT_BY_TRUTH_BLIND_MAXIMIN_FALLBACK",
+  "power_is_frozen": true,
+  "selection_reason": "No power passed every stability gate. The recommendation maximizes the worst-case value across ARI, module Jaccard and TOM correlation among powers retaining sufficient connectivity.",
+  "selected_metrics": {
+    "stability_pass": false,
+    "stability_floor": 0.16463284849201912,
+    "all_subtype_stability_floor": 0.16463284849201912,
+    "adequate_subtype_count": 5.0,
+    "small_subtype_count": 0.0,
+    "min_success_rate": 1.0,
+    "min_median_aligned_gene_fraction": 1.0,
+    "min_median_ari": 0.16463284849201912,
+    "min_median_module_jaccard": 0.3680279310681571,
+    "min_median_tom_spearman": 0.6983124711260897,
+    "min_base_mean_connectivity": 6.78679232667056,
+    "scale_free_subtype_pass_fraction": 0.0,
+    "median_scale_free_r2": 0.5426981020585973
+  },
+  "candidate_powers": [
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "subtypes": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stability_config": {
+    "candidate_powers": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "bootstrap_repeats": 30,
+    "delete_repeats": 20,
+    "delete_fraction": 0.2,
+    "min_success_rate": 0.9,
+    "min_aligned_gene_fraction": 0.95,
+    "min_median_ari": 0.5,
+    "min_median_module_jaccard": 0.5,
+    "min_median_tom_spearman": 0.7,
+    "min_base_mean_connectivity": 1.0,
+    "scale_free_r2_target": 0.8,
+    "small_subtype_threshold": 30,
+    "implementation_version": "wgcna-power-stability-1.1.0"
+  },
+  "build_config": {
+    "correlation_method": "pearson",
+    "network_type": "signed",
+    "powers": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "power_mode": "fixed",
+    "fixed_power": 4,
+    "scale_free_r2_target": 0.8,
+    "min_subtype_pass_fraction": 0.6,
+    "min_mean_connectivity": 1.0,
+    "scale_free_bins": 10,
+    "min_module_size": 10,
+    "deep_split": 2,
+    "pam_stage": true,
+    "pam_respects_dendro": true,
+    "merge_cut_height": 0.25,
+    "max_merge_iterations": 10,
+    "module_cut_backend": "dynamic_tree_cut",
+    "max_missing_fraction": 0.2,
+    "variance_epsilon": 1e-12,
+    "small_subtype_threshold": 30,
+    "implementation_version": "python-wgcna-builder-1.1.0"
+  },
+  "stability_gate_passed": false,
+  "fallback_used": true,
+  "downstream_fixed_power": 4,
+  "original_selection_status": "PROVISIONAL_MAXIMIN_STABILITY_FALLBACK",
+  "original_power_is_frozen": false,
+  "source_manifest": "/data/WJR/gesubnet_agent/1_audit_framework_v2/runs/SGT_DREAM4_FULL_seed20260811_power_stability_wgcna_20260806T070945_17bd08/power_stability/wgcna/outputs/wgcna_stability_selected_power.json",
+  "source_manifest_sha256": "cc73e64d0206028347fd71484d1c850769fc9cf3c62dc5a1ed6ba9062ecc73b6",
+  "protocol_amendment": {
+    "amendment_id": "SGT-WGCNA-POWER-FALLBACK-001",
+    "created_at_utc": "2026-08-06T07:21:01.819821+00:00",
+    "scope": "synthetic_ground_truth_wgcna_only",
+    "truth_blind": true,
+    "external_evidence_blind": true,
+    "thresholds_relaxed": false,
+    "candidate_powers_changed": false,
+    "selected_power_changed": false,
+    "reason": "No candidate power passed every strict module-stability gate. The existing deterministic maximin fallback is fixed only to permit reproducible downstream WGCNA construction and auditing. Failure of the strict stability gates remains explicit and must be propagated as a method-level warning."
+  },
+  "interpretation_boundary": "power_is_frozen=True means the truth-blind fallback power is fixed for reproducible downstream execution. It does not mean the strict stability gates passed. Refer to stability_gate_passed=False and the original selection diagnostics.",
+  "warnings": [
+    "WGCNA power was fixed by a truth-blind maximin fallback because no candidate passed all strict stability gates; module-partition instability must remain visible in downstream interpretation."
+  ]
+}
